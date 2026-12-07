@@ -29,7 +29,7 @@ namespace ShiftSoftwareLocalization.Identity {
         private static global::System.Globalization.CultureInfo resourceCulture;
         
         [global::System.Diagnostics.CodeAnalysis.SuppressMessageAttribute("Microsoft.Performance", "CA1811:AvoidUncalledPrivateCode")]
-        public Resource() {
+        internal Resource() {
         }
         
         /// <summary>
@@ -57,141 +57,6 @@ namespace ShiftSoftwareLocalization.Identity {
             }
             set {
                 resourceCulture = value;
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to {0} can&apos;t be reached right now. Try again later..
-        /// </summary>
-        public static string _0__can_t_be_reached_right_now__Try_again_later_ {
-            get {
-                return ResourceManager.GetString("{0} can't be reached right now. Try again later.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to {0} didn&apos;t confirm that account&apos;s email address. Try another {0} account..
-        /// </summary>
-        public static string _0__didn_t_confirm_that_account_s_email_address__Try_another__0__account_ {
-            get {
-                return ResourceManager.GetString("{0} didn't confirm that account's email address. Try another {0} account.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to {0} hasn&apos;t confirmed the sign-in yet. Finish it in the {0} window, then try again..
-        /// </summary>
-        public static string _0__hasn_t_confirmed_the_sign_in_yet__Finish_it_in_the__0__window__then_try_again_ {
-            get {
-                return ResourceManager.GetString("{0} hasn't confirmed the sign-in yet. Finish it in the {0} window, then try again.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to {0} is asking to sign in..
-        /// </summary>
-        public static string _0__is_asking_to_sign_in_ {
-            get {
-                return ResourceManager.GetString("{0} is asking to sign in.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to {0} is signed in as {1}..
-        /// </summary>
-        public static string _0__is_signed_in_as__1__ {
-            get {
-                return ResourceManager.GetString("{0} is signed in as {1}.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to {0} sign-in linked to your account.
-        /// </summary>
-        public static string _0__sign_in_linked_to_your_account {
-            get {
-                return ResourceManager.GetString("{0} sign-in linked to your account", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to A {0} account just signed in to your account. From now on it can sign in without your password..
-        /// </summary>
-        public static string A__0__account_just_signed_in_to_your_account__From_now_on_it_can_sign_in_without_your_password_ {
-            get {
-                return ResourceManager.GetString("A {0} account just signed in to your account. From now on it can sign in without your password.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to A day can be listed only once.
-        /// </summary>
-        public static string A_day_can_be_listed_only_once {
-            get {
-                return ResourceManager.GetString("A day can be listed only once", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to A day must be between 0 (Sunday) and 6 (Saturday).
-        /// </summary>
-        public static string A_day_must_be_between_0__Sunday__and_6__Saturday_ {
-            get {
-                return ResourceManager.GetString("A day must be between 0 (Sunday) and 6 (Saturday)", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to A device shows a code, and someone types this account&apos;s username and password on their phone. The device gets this account&apos;s full access. Accounts with this on are never asked for MFA. Turning it off signs the account out everywhere. Use it only for accounts made for devices..
-        /// </summary>
-        public static string A_device_shows_a_code__and_someone_types_this_account_s_username_and_password_on_their_phone__The_device_gets_this_account_s_full_access__Accounts_with_this_on_are_never_asked_for_MFA__Turning_it_off_signs_the_account_out_everywhere__Use_it_only_for_accounts_made_for_devices_ {
-            get {
-                return ResourceManager.GetString("A device shows a code, and someone types this account's username and password on their phone. The device gets this account's full access. Accounts with this on are never asked for MFA. Turning it off signs the account out everywhere. Use it only for accounts made for devices.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to A Google account with this account&apos;s email can sign in without the password. Changing the email stops it..
-        /// </summary>
-        public static string A_Google_account_with_this_account_s_email_can_sign_in_without_the_password__Changing_the_email_stops_it_ {
-            get {
-                return ResourceManager.GetString("A Google account with this account's email can sign in without the password. Changing the email stops it.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to A Microsoft account with this account&apos;s email can sign in without the password. Changing the email stops it..
-        /// </summary>
-        public static string A_Microsoft_account_with_this_account_s_email_can_sign_in_without_the_password__Changing_the_email_stops_it_ {
-            get {
-                return ResourceManager.GetString("A Microsoft account with this account's email can sign in without the password. Changing the email stops it.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to A Microsoft or Google account with this account&apos;s email can sign in without the password. Changing the email stops it..
-        /// </summary>
-        public static string A_Microsoft_or_Google_account_with_this_account_s_email_can_sign_in_without_the_password__Changing_the_email_stops_it_ {
-            get {
-                return ResourceManager.GetString("A Microsoft or Google account with this account's email can sign in without the password. Changing the email stops it.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to A new password will be saved for this user..
-        /// </summary>
-        public static string A_new_password_will_be_saved_for_this_user_ {
-            get {
-                return ResourceManager.GetString("A new password will be saved for this user.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Access.
-        /// </summary>
-        public static string Access {
-            get {
-                return ResourceManager.GetString("Access", resourceCulture);
             }
         }
         
@@ -232,24 +97,6 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to ACCOUNT SECURITY.
-        /// </summary>
-        public static string ACCOUNT_SECURITY {
-            get {
-                return ResourceManager.GetString("ACCOUNT SECURITY", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Accounts that allow device sign-in can&apos;t be asked to change their password at next sign-in..
-        /// </summary>
-        public static string Accounts_that_allow_device_sign_in_can_t_be_asked_to_change_their_password_at_next_sign_in_ {
-            get {
-                return ResourceManager.GetString("Accounts that allow device sign-in can't be asked to change their password at next sign-in.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Action Tree.
         /// </summary>
         public static string Action_Tree {
@@ -259,101 +106,11 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Actions.
-        /// </summary>
-        public static string Actions {
-            get {
-                return ResourceManager.GetString("Actions", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Active.
         /// </summary>
         public static string Active {
             get {
                 return ResourceManager.GetString("Active", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Add a Phone Number.
-        /// </summary>
-        public static string Add_a_Phone_Number {
-            get {
-                return ResourceManager.GetString("Add a Phone Number", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Add an Email.
-        /// </summary>
-        public static string Add_an_Email {
-            get {
-                return ResourceManager.GetString("Add an Email", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Add at least one shift.
-        /// </summary>
-        public static string Add_at_least_one_shift {
-            get {
-                return ResourceManager.GetString("Add at least one shift", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Add at least one shift group.
-        /// </summary>
-        public static string Add_at_least_one_shift_group {
-            get {
-                return ResourceManager.GetString("Add at least one shift group", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Add at least one weekend rule.
-        /// </summary>
-        public static string Add_at_least_one_weekend_rule {
-            get {
-                return ResourceManager.GetString("Add at least one weekend rule", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Additional account verification is required before signing in..
-        /// </summary>
-        public static string Additional_account_verification_is_required_before_signing_in_ {
-            get {
-                return ResourceManager.GetString("Additional account verification is required before signing in.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Additional account verification is required before the authenticator can be changed..
-        /// </summary>
-        public static string Additional_account_verification_is_required_before_the_authenticator_can_be_changed_ {
-            get {
-                return ResourceManager.GetString("Additional account verification is required before the authenticator can be changed.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Additional account verification is required before the password can be changed..
-        /// </summary>
-        public static string Additional_account_verification_is_required_before_the_password_can_be_changed_ {
-            get {
-                return ResourceManager.GetString("Additional account verification is required before the password can be changed.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Additional authentication required.
-        /// </summary>
-        public static string Additional_authentication_required {
-            get {
-                return ResourceManager.GetString("Additional authentication required", resourceCulture);
             }
         }
         
@@ -372,96 +129,6 @@ namespace ShiftSoftwareLocalization.Identity {
         public static string Allow {
             get {
                 return ResourceManager.GetString("Allow", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Allow device sign-in.
-        /// </summary>
-        public static string Allow_device_sign_in {
-            get {
-                return ResourceManager.GetString("Allow device sign-in", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to An administrator reset your authenticator app. Ask them for a recovery code. The next time you sign in, you enter it with your password and then set up a new authenticator app..
-        /// </summary>
-        public static string An_administrator_reset_your_authenticator_app__Ask_them_for_a_recovery_code__The_next_time_you_sign_in__you_enter_it_with_your_password_and_then_set_up_a_new_authenticator_app_ {
-            get {
-                return ResourceManager.GetString("An administrator reset your authenticator app. Ask them for a recovery code. The next time you sign in, you enter it with your password and then set up a new authenticator app.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to An error occurred while loading the permissions.
-        /// </summary>
-        public static string An_error_occurred_while_loading_the_permissions {
-            get {
-                return ResourceManager.GetString("An error occurred while loading the permissions", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to An error occurred while resetting the password..
-        /// </summary>
-        public static string An_error_occurred_while_resetting_the_password_ {
-            get {
-                return ResourceManager.GetString("An error occurred while resetting the password.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to An error occurred while resetting TOTP Authentication..
-        /// </summary>
-        public static string An_error_occurred_while_resetting_TOTP_Authentication_ {
-            get {
-                return ResourceManager.GetString("An error occurred while resetting TOTP Authentication.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to An error occurred while verifying the email..
-        /// </summary>
-        public static string An_error_occurred_while_verifying_the_email_ {
-            get {
-                return ResourceManager.GetString("An error occurred while verifying the email.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to An error occurred while verifying the phone..
-        /// </summary>
-        public static string An_error_occurred_while_verifying_the_phone_ {
-            get {
-                return ResourceManager.GetString("An error occurred while verifying the phone.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Another account already uses this email..
-        /// </summary>
-        public static string Another_account_already_uses_this_email_ {
-            get {
-                return ResourceManager.GetString("Another account already uses this email.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Another account already uses this username..
-        /// </summary>
-        public static string Another_account_already_uses_this_username_ {
-            get {
-                return ResourceManager.GetString("Another account already uses this username.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to any row.
-        /// </summary>
-        public static string any_row {
-            get {
-                return ResourceManager.GetString("any row", resourceCulture);
             }
         }
         
@@ -502,15 +169,6 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Applies to.
-        /// </summary>
-        public static string Applies_to {
-            get {
-                return ResourceManager.GetString("Applies to", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Apps.
         /// </summary>
         public static string Apps {
@@ -529,24 +187,6 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Ask the user to change this password at next sign-in.
-        /// </summary>
-        public static string Ask_the_user_to_change_this_password_at_next_sign_in {
-            get {
-                return ResourceManager.GetString("Ask the user to change this password at next sign-in", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Ask your administrator for a recovery code, then enter it with your current password to set up a new authenticator app for two-factor authentication (MFA). This does not reset your password..
-        /// </summary>
-        public static string Ask_your_administrator_for_a_recovery_code__then_enter_it_with_your_current_password_to_set_up_a_new_authenticator_app_for_two_factor_authentication__MFA___This_does_not_reset_your_password_ {
-            get {
-                return ResourceManager.GetString("Ask your administrator for a recovery code, then enter it with your current password to set up a new authenticator app for two-factor authentication (MFA). This does not reset your password.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Assign Random Passwords.
         /// </summary>
         public static string Assign_Random_Passwords {
@@ -556,137 +196,11 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Assigned Users.
-        /// </summary>
-        public static string Assigned_Users {
-            get {
-                return ResourceManager.GetString("Assigned Users", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Auth Code.
         /// </summary>
         public static string Auth_Code {
             get {
                 return ResourceManager.GetString("Auth Code", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Authenticator.
-        /// </summary>
-        public static string Authenticator {
-            get {
-                return ResourceManager.GetString("Authenticator", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Authenticator App (TOTP).
-        /// </summary>
-        public static string Authenticator_App__TOTP_ {
-            get {
-                return ResourceManager.GetString("Authenticator App (TOTP)", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Authenticator app (TOTP) is set up.
-        /// </summary>
-        public static string Authenticator_app__TOTP__is_set_up {
-            get {
-                return ResourceManager.GetString("Authenticator app (TOTP) is set up", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Authenticator code.
-        /// </summary>
-        public static string Authenticator_code {
-            get {
-                return ResourceManager.GetString("Authenticator code", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Authenticator recovery completed. Sign in with your password and a new code from your authenticator..
-        /// </summary>
-        public static string Authenticator_recovery_completed__Sign_in_with_your_password_and_a_new_code_from_your_authenticator_ {
-            get {
-                return ResourceManager.GetString("Authenticator recovery completed. Sign in with your password and a new code from your authenticator.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Authenticator recovery is required.
-        /// </summary>
-        public static string Authenticator_recovery_is_required {
-            get {
-                return ResourceManager.GetString("Authenticator recovery is required", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Authenticator recovery is required. Contact your administrator..
-        /// </summary>
-        public static string Authenticator_recovery_is_required__Contact_your_administrator_ {
-            get {
-                return ResourceManager.GetString("Authenticator recovery is required. Contact your administrator.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Authenticator replaced.
-        /// </summary>
-        public static string Authenticator_replaced {
-            get {
-                return ResourceManager.GetString("Authenticator replaced", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Authenticator set up.
-        /// </summary>
-        public static string Authenticator_set_up {
-            get {
-                return ResourceManager.GetString("Authenticator set up", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Authenticator setup QR code.
-        /// </summary>
-        public static string Authenticator_setup_QR_code {
-            get {
-                return ResourceManager.GetString("Authenticator setup QR code", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Authenticator updated. Additional account verification is required before signing in..
-        /// </summary>
-        public static string Authenticator_updated__Additional_account_verification_is_required_before_signing_in_ {
-            get {
-                return ResourceManager.GetString("Authenticator updated. Additional account verification is required before signing in.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Back.
-        /// </summary>
-        public static string Back {
-            get {
-                return ResourceManager.GetString("Back", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Back to login.
-        /// </summary>
-        public static string Back_to_login {
-            get {
-                return ResourceManager.GetString("Back to login", resourceCulture);
             }
         }
         
@@ -709,7 +223,7 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Below users hold accesses that you don&apos;t hold, so none of the selected users was changed.
+        ///   Looks up a localized string similar to Below users hold accesses that you don't hold, so none of the selected users was changed.
         /// </summary>
         public static string Below_users_hold_accesses_that_you_don_t_hold__so_none_of_the_selected_users_was_changed {
             get {
@@ -785,25 +299,7 @@ namespace ShiftSoftwareLocalization.Identity {
         /// </summary>
         public static string Built_In_Data_can_t_be_modified_ {
             get {
-                return ResourceManager.GetString("Built-In Data can't be modified.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Calendar.
-        /// </summary>
-        public static string Calendar {
-            get {
-                return ResourceManager.GetString("Calendar", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Calendar Entries.
-        /// </summary>
-        public static string Calendar_Entries {
-            get {
-                return ResourceManager.GetString("Calendar Entries", resourceCulture);
+                return ResourceManager.GetString("Built-In Data can\'t be modified.", resourceCulture);
             }
         }
         
@@ -817,56 +313,11 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Can&apos;t access your account?.
-        /// </summary>
-        public static string Can_t_access_your_account_ {
-            get {
-                return ResourceManager.GetString("Can't access your account?", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Can&apos;t scan it? Enter this key manually:.
-        /// </summary>
-        public static string Can_t_scan_it__Enter_this_key_manually_ {
-            get {
-                return ResourceManager.GetString("Can't scan it? Enter this key manually:", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Cancel.
         /// </summary>
         public static string Cancel {
             get {
                 return ResourceManager.GetString("Cancel", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Cancel setup.
-        /// </summary>
-        public static string Cancel_setup {
-            get {
-                return ResourceManager.GetString("Cancel setup", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Cancellation could not be confirmed. Sign in again to check whether the password change completed..
-        /// </summary>
-        public static string Cancellation_could_not_be_confirmed__Sign_in_again_to_check_whether_the_password_change_completed_ {
-            get {
-                return ResourceManager.GetString("Cancellation could not be confirmed. Sign in again to check whether the password change completed.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Cancellation could not be confirmed. Sign in again to check whether the security change completed..
-        /// </summary>
-        public static string Cancellation_could_not_be_confirmed__Sign_in_again_to_check_whether_the_security_change_completed_ {
-            get {
-                return ResourceManager.GetString("Cancellation could not be confirmed. Sign in again to check whether the security change completed.", resourceCulture);
             }
         }
         
@@ -880,128 +331,11 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Chat Bot.
-        /// </summary>
-        public static string Chat_Bot {
-            get {
-                return ResourceManager.GetString("Chat Bot", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Check the entered value and try again..
-        /// </summary>
-        public static string Check_the_entered_value_and_try_again_ {
-            get {
-                return ResourceManager.GetString("Check the entered value and try again.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Check your connection and try again in a moment..
-        /// </summary>
-        public static string Check_your_connection_and_try_again_in_a_moment_ {
-            get {
-                return ResourceManager.GetString("Check your connection and try again in a moment.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Check your inbox.
-        /// </summary>
-        public static string Check_your_inbox {
-            get {
-                return ResourceManager.GetString("Check your inbox", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Check your saved email inbox. Wait before requesting another link..
-        /// </summary>
-        public static string Check_your_saved_email_inbox__Wait_before_requesting_another_link_ {
-            get {
-                return ResourceManager.GetString("Check your saved email inbox. Wait before requesting another link.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Checking the code….
-        /// </summary>
-        public static string Checking_the_code… {
-            get {
-                return ResourceManager.GetString("Checking the code…", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Checking your link….
-        /// </summary>
-        public static string Checking_your_link… {
-            get {
-                return ResourceManager.GetString("Checking your link…", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Choose a new password.
-        /// </summary>
-        public static string Choose_a_new_password {
-            get {
-                return ResourceManager.GetString("Choose a new password", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Choose a password different from your current password..
-        /// </summary>
-        public static string Choose_a_password_different_from_your_current_password_ {
-            get {
-                return ResourceManager.GetString("Choose a password different from your current password.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Choose a password that meets the password requirements and try again..
-        /// </summary>
-        public static string Choose_a_password_that_meets_the_password_requirements_and_try_again_ {
-            get {
-                return ResourceManager.GetString("Choose a password that meets the password requirements and try again.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Choose a strong password.
         /// </summary>
         public static string Choose_a_strong_password {
             get {
                 return ResourceManager.GetString("Choose a strong password", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Choose how you&apos;d like to get back in..
-        /// </summary>
-        public static string Choose_how_you_d_like_to_get_back_in_ {
-            get {
-                return ResourceManager.GetString("Choose how you'd like to get back in.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Choose Sign in with Microsoft and use your organization&apos;s account, not a personal or other account..
-        /// </summary>
-        public static string Choose_Sign_in_with_Microsoft_and_use_your_organization_s_account__not_a_personal_or_other_account_ {
-            get {
-                return ResourceManager.GetString("Choose Sign in with Microsoft and use your organization's account, not a personal or other account.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Choose Sign in with Microsoft. Your account has no password here..
-        /// </summary>
-        public static string Choose_Sign_in_with_Microsoft__Your_account_has_no_password_here_ {
-            get {
-                return ResourceManager.GetString("Choose Sign in with Microsoft. Your account has no password here.", resourceCulture);
             }
         }
         
@@ -1051,33 +385,6 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Click an access level on any action below to list all active users who have that access..
-        /// </summary>
-        public static string Click_an_access_level_on_any_action_below_to_list_all_active_users_who_have_that_access_ {
-            get {
-                return ResourceManager.GetString("Click an access level on any action below to list all active users who have that access.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Close.
-        /// </summary>
-        public static string Close {
-            get {
-                return ResourceManager.GetString("Close", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Code.
-        /// </summary>
-        public static string Code {
-            get {
-                return ResourceManager.GetString("Code", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Code Challenge.
         /// </summary>
         public static string Code_Challenge {
@@ -1087,29 +394,11 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Code from the new app.
-        /// </summary>
-        public static string Code_from_the_new_app {
-            get {
-                return ResourceManager.GetString("Code from the new app", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Code Verifier.
         /// </summary>
         public static string Code_Verifier {
             get {
                 return ResourceManager.GetString("Code Verifier", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Combined permissions from the user&apos;s access trees and user-specific access..
-        /// </summary>
-        public static string Combined_permissions_from_the_user_s_access_trees_and_user_specific_access_ {
-            get {
-                return ResourceManager.GetString("Combined permissions from the user's access trees and user-specific access.", resourceCulture);
             }
         }
         
@@ -1150,47 +439,11 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Company Branch Feature is locked.
-        /// </summary>
-        public static string Company_Branch_Feature_is_locked {
-            get {
-                return ResourceManager.GetString("Company Branch Feature is locked", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Company Branch List.
         /// </summary>
         public static string Company_Branch_List {
             get {
                 return ResourceManager.GetString("Company Branch List", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Company Calendar Entries.
-        /// </summary>
-        public static string Company_Calendar_Entries {
-            get {
-                return ResourceManager.GetString("Company Calendar Entries", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Company Calendar Entry.
-        /// </summary>
-        public static string Company_Calendar_Entry {
-            get {
-                return ResourceManager.GetString("Company Calendar Entry", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Company Calendar feature is locked..
-        /// </summary>
-        public static string Company_Calendar_feature_is_locked_ {
-            get {
-                return ResourceManager.GetString("Company Calendar feature is locked.", resourceCulture);
             }
         }
         
@@ -1213,47 +466,11 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Company Termination Date.
-        /// </summary>
-        public static string Company_TerminationDate {
-            get {
-                return ResourceManager.GetString("Company TerminationDate", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Company Type.
         /// </summary>
         public static string Company_Type {
             get {
                 return ResourceManager.GetString("Company Type", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Confirm and continue.
-        /// </summary>
-        public static string Confirm_and_continue {
-            get {
-                return ResourceManager.GetString("Confirm and continue", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Confirm authenticator.
-        /// </summary>
-        public static string Confirm_authenticator {
-            get {
-                return ResourceManager.GetString("Confirm authenticator", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Confirm it&apos;s you.
-        /// </summary>
-        public static string Confirm_it_s_you {
-            get {
-                return ResourceManager.GetString("Confirm it's you", resourceCulture);
             }
         }
         
@@ -1267,164 +484,11 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Confirm with {0}.
-        /// </summary>
-        public static string Confirm_with__0_ {
-            get {
-                return ResourceManager.GetString("Confirm with {0}", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Confirm your current administrator account to continue. Your edits and selection will stay here..
-        /// </summary>
-        public static string Confirm_your_current_administrator_account_to_continue__Your_edits_and_selection_will_stay_here_ {
-            get {
-                return ResourceManager.GetString("Confirm your current administrator account to continue. Your edits and selection will stay here.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Confirm your current authenticator.
-        /// </summary>
-        public static string Confirm_your_current_authenticator {
-            get {
-                return ResourceManager.GetString("Confirm your current authenticator", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Confirm your current password.
-        /// </summary>
-        public static string Confirm_your_current_password {
-            get {
-                return ResourceManager.GetString("Confirm your current password", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Confirm your identity.
-        /// </summary>
-        public static string Confirm_your_identity {
-            get {
-                return ResourceManager.GetString("Confirm your identity", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Confirm your password and applicable MFA to continue this change..
-        /// </summary>
-        public static string Confirm_your_password_and_applicable_MFA_to_continue_this_change_ {
-            get {
-                return ResourceManager.GetString("Confirm your password and applicable MFA to continue this change.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Confirm your password when you are asked, then issue the code again..
-        /// </summary>
-        public static string Confirm_your_password_when_you_are_asked__then_issue_the_code_again_ {
-            get {
-                return ResourceManager.GetString("Confirm your password when you are asked, then issue the code again.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Confirm your password when you are asked, then turn off MFA again..
-        /// </summary>
-        public static string Confirm_your_password_when_you_are_asked__then_turn_off_MFA_again_ {
-            get {
-                return ResourceManager.GetString("Confirm your password when you are asked, then turn off MFA again.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Confirmation could not be completed. Your action has not been retried. Cancel and try again later..
-        /// </summary>
-        public static string Confirmation_could_not_be_completed__Your_action_has_not_been_retried__Cancel_and_try_again_later_ {
-            get {
-                return ResourceManager.GetString("Confirmation could not be completed. Your action has not been retried. Cancel and try again later.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Conflict.
-        /// </summary>
-        public static string Conflict {
-            get {
-                return ResourceManager.GetString("Conflict", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Contact your administrator..
-        /// </summary>
-        public static string Contact_your_administrator_ {
-            get {
-                return ResourceManager.GetString("Contact your administrator.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Contacts.
         /// </summary>
         public static string Contacts {
             get {
                 return ResourceManager.GetString("Contacts", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Continue.
-        /// </summary>
-        public static string Continue {
-            get {
-                return ResourceManager.GetString("Continue", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Continue recovery.
-        /// </summary>
-        public static string Continue_recovery {
-            get {
-                return ResourceManager.GetString("Continue recovery", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Copied.
-        /// </summary>
-        public static string Copied {
-            get {
-                return ResourceManager.GetString("Copied", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Copy code.
-        /// </summary>
-        public static string Copy_code {
-            get {
-                return ResourceManager.GetString("Copy code", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Copy setup key.
-        /// </summary>
-        public static string Copy_setup_key {
-            get {
-                return ResourceManager.GetString("Copy setup key", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Could not start two-factor setup. Please try again..
-        /// </summary>
-        public static string Could_not_start_two_factor_setup__Please_try_again_ {
-            get {
-                return ResourceManager.GetString("Could not start two-factor setup. Please try again.", resourceCulture);
             }
         }
         
@@ -1492,24 +556,6 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Day.
-        /// </summary>
-        public static string Day {
-            get {
-                return ResourceManager.GetString("Day", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Days of Week.
-        /// </summary>
-        public static string Days_of_Week {
-            get {
-                return ResourceManager.GetString("Days of Week", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Delete.
         /// </summary>
         public static string Delete {
@@ -1573,33 +619,6 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Device not signed in.
-        /// </summary>
-        public static string Device_not_signed_in {
-            get {
-                return ResourceManager.GetString("Device not signed in", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Device sign-in.
-        /// </summary>
-        public static string Device_sign_in {
-            get {
-                return ResourceManager.GetString("Device sign-in", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Direct.
-        /// </summary>
-        public static string Direct {
-            get {
-                return ResourceManager.GetString("Direct", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Display Name.
         /// </summary>
         public static string Display_Name {
@@ -1614,24 +633,6 @@ namespace ShiftSoftwareLocalization.Identity {
         public static string Display_Name_is_required {
             get {
                 return ResourceManager.GetString("Display Name is required", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Display Order.
-        /// </summary>
-        public static string Display_Order {
-            get {
-                return ResourceManager.GetString("Display Order", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Done.
-        /// </summary>
-        public static string Done {
-            get {
-                return ResourceManager.GetString("Done", resourceCulture);
             }
         }
         
@@ -1654,56 +655,11 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Effective Permissions.
-        /// </summary>
-        public static string Effective_Permissions {
-            get {
-                return ResourceManager.GetString("Effective Permissions", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Email.
         /// </summary>
         public static string Email {
             get {
                 return ResourceManager.GetString("Email", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Email actions.
-        /// </summary>
-        public static string Email_actions {
-            get {
-                return ResourceManager.GetString("Email actions", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Email Addresses.
-        /// </summary>
-        public static string Email_Addresses {
-            get {
-                return ResourceManager.GetString("Email Addresses", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Email requests are unavailable right now. Please wait and try again..
-        /// </summary>
-        public static string Email_requests_are_unavailable_right_now__Please_wait_and_try_again_ {
-            get {
-                return ResourceManager.GetString("Email requests are unavailable right now. Please wait and try again.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Email verification is unavailable here..
-        /// </summary>
-        public static string Email_verification_is_unavailable_here_ {
-            get {
-                return ResourceManager.GetString("Email verification is unavailable here.", resourceCulture);
             }
         }
         
@@ -1717,236 +673,11 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Email verified.
-        /// </summary>
-        public static string Email_verified {
-            get {
-                return ResourceManager.GetString("Email verified", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Enabled.
-        /// </summary>
-        public static string Enabled {
-            get {
-                return ResourceManager.GetString("Enabled", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to End Date.
-        /// </summary>
-        public static string End_Date {
-            get {
-                return ResourceManager.GetString("End Date", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to End Time.
-        /// </summary>
-        public static string End_Time {
-            get {
-                return ResourceManager.GetString("End Time", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Ends the next day.
-        /// </summary>
-        public static string Ends_the_next_day {
-            get {
-                return ResourceManager.GetString("Ends the next day", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Enroll Two Factor.
-        /// </summary>
-        public static string Enroll_Two_Factor {
-            get {
-                return ResourceManager.GetString("Enroll Two Factor", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Enter a code from the authenticator app you use now. It keeps working until the new one is confirmed..
-        /// </summary>
-        public static string Enter_a_code_from_the_authenticator_app_you_use_now__It_keeps_working_until_the_new_one_is_confirmed_ {
-            get {
-                return ResourceManager.GetString("Enter a code from the authenticator app you use now. It keeps working until the new one is confirmed.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Enter a code from your authenticator app. After that you sign in with your password only, and you are signed out on your other devices..
-        /// </summary>
-        public static string Enter_a_code_from_your_authenticator_app__After_that_you_sign_in_with_your_password_only__and_you_are_signed_out_on_your_other_devices_ {
-            get {
-                return ResourceManager.GetString("Enter a code from your authenticator app. After that you sign in with your password only, and you are signed out on your other devices.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Enter a time of day.
-        /// </summary>
-        public static string Enter_a_time_of_day {
-            get {
-                return ResourceManager.GetString("Enter a time of day", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Enter another code.
-        /// </summary>
-        public static string Enter_another_code {
-            get {
-                return ResourceManager.GetString("Enter another code", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Enter the 6-digit code from your authenticator app before you choose a new password..
-        /// </summary>
-        public static string Enter_the_6_digit_code_from_your_authenticator_app_before_you_choose_a_new_password_ {
-            get {
-                return ResourceManager.GetString("Enter the 6-digit code from your authenticator app before you choose a new password.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Enter the code from your two-factor authentication app or browser extension below.
-        /// </summary>
-        public static string Enter_the_code_from_your_two_factor_authentication_app_or_browser_extension_below {
-            get {
-                return ResourceManager.GetString("Enter the code from your two-factor authentication app or browser extension below", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Enter the code shown on the device..
-        /// </summary>
-        public static string Enter_the_code_shown_on_the_device_ {
-            get {
-                return ResourceManager.GetString("Enter the code shown on the device.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Enter the code the app shows, using digits only..
-        /// </summary>
-        public static string Enter_the_code_the_app_shows__using_digits_only_ {
-            get {
-                return ResourceManager.GetString("Enter the code the app shows, using digits only.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Enter the password you use now. Then you can choose a new one..
-        /// </summary>
-        public static string Enter_the_password_you_use_now__Then_you_can_choose_a_new_one_ {
-            get {
-                return ResourceManager.GetString("Enter the password you use now. Then you can choose a new one.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Enter the password..
-        /// </summary>
-        public static string Enter_the_password_ {
-            get {
-                return ResourceManager.GetString("Enter the password.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Enter the username..
-        /// </summary>
-        public static string Enter_the_username_ {
-            get {
-                return ResourceManager.GetString("Enter the username.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Enter your authenticator code.
-        /// </summary>
-        public static string Enter_your_authenticator_code {
-            get {
-                return ResourceManager.GetString("Enter your authenticator code", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Enter your password to start setting up an authenticator app..
-        /// </summary>
-        public static string Enter_your_password_to_start_setting_up_an_authenticator_app_ {
-            get {
-                return ResourceManager.GetString("Enter your password to start setting up an authenticator app.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Enter your saved email address..
-        /// </summary>
-        public static string Enter_your_saved_email_address_ {
-            get {
-                return ResourceManager.GetString("Enter your saved email address.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Enter your username or saved email address..
-        /// </summary>
-        public static string Enter_your_username_or_saved_email_address_ {
-            get {
-                return ResourceManager.GetString("Enter your username or saved email address.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Entry Type.
-        /// </summary>
-        public static string Entry_Type {
-            get {
-                return ResourceManager.GetString("Entry Type", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Error.
         /// </summary>
         public static string Error {
             get {
                 return ResourceManager.GetString("Error", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Error reference.
-        /// </summary>
-        public static string Error_reference {
-            get {
-                return ResourceManager.GetString("Error reference", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Every day.
-        /// </summary>
-        public static string Every_day {
-            get {
-                return ResourceManager.GetString("Every day", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Export CSV.
-        /// </summary>
-        public static string Export_CSV {
-            get {
-                return ResourceManager.GetString("Export CSV", resourceCulture);
             }
         }
         
@@ -1969,15 +700,6 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to First confirm the person&apos;s identity using your team&apos;s procedure. Record the support ticket or a short note below. Shift saves this note for audit but cannot verify whether it is true..
-        /// </summary>
-        public static string First_confirm_the_person_s_identity_using_your_team_s_procedure__Record_the_support_ticket_or_a_short_note_below__Shift_saves_this_note_for_audit_but_cannot_verify_whether_it_is_true_ {
-            get {
-                return ResourceManager.GetString("First confirm the person's identity using your team's procedure. Record the support ticket or a short note below. Shift saves this note for audit but cannot verify whether it is true.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Flag.
         /// </summary>
         public static string Flag {
@@ -1987,65 +709,11 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to For {0}.
-        /// </summary>
-        public static string For__0_ {
-            get {
-                return ResourceManager.GetString("For {0}", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to For TVs and other devices that sign in with a code.
-        /// </summary>
-        public static string For_TVs_and_other_devices_that_sign_in_with_a_code {
-            get {
-                return ResourceManager.GetString("For TVs and other devices that sign in with a code", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Forbidden.
-        /// </summary>
-        public static string Forbidden {
-            get {
-                return ResourceManager.GetString("Forbidden", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Forgot password.
-        /// </summary>
-        public static string Forgot_password {
-            get {
-                return ResourceManager.GetString("Forgot password", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Forgot Password?.
         /// </summary>
         public static string Forgot_Password_ {
             get {
                 return ResourceManager.GetString("Forgot Password?", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Fri.
-        /// </summary>
-        public static string Fri {
-            get {
-                return ResourceManager.GetString("Fri", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to From now on, sign in with your password and a code from this app..
-        /// </summary>
-        public static string From_now_on__sign_in_with_your_password_and_a_code_from_this_app_ {
-            get {
-                return ResourceManager.GetString("From now on, sign in with your password and a code from this app.", resourceCulture);
             }
         }
         
@@ -2064,150 +732,6 @@ namespace ShiftSoftwareLocalization.Identity {
         public static string General {
             get {
                 return ResourceManager.GetString("General", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Generate password.
-        /// </summary>
-        public static string Generate_password {
-            get {
-                return ResourceManager.GetString("Generate password", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Get a password reset link by email..
-        /// </summary>
-        public static string Get_a_password_reset_link_by_email_ {
-            get {
-                return ResourceManager.GetString("Get a password reset link by email.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Give this code to the verified person through your established private channel. It can be used once and expires at:.
-        /// </summary>
-        public static string Give_this_code_to_the_verified_person_through_your_established_private_channel__It_can_be_used_once_and_expires_at_ {
-            get {
-                return ResourceManager.GetString("Give this code to the verified person through your established private channel. It can be used once and expires at:", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Go to login.
-        /// </summary>
-        public static string Go_to_login {
-            get {
-                return ResourceManager.GetString("Go to login", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Go to sign in.
-        /// </summary>
-        public static string Go_to_sign_in {
-            get {
-                return ResourceManager.GetString("Go to sign in", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Google.
-        /// </summary>
-        public static string Google {
-            get {
-                return ResourceManager.GetString("Google", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Google can&apos;t confirm this account&apos;s email..
-        /// </summary>
-        public static string Google_can_t_confirm_this_account_s_email_ {
-            get {
-                return ResourceManager.GetString("Google can't confirm this account's email.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Google sign-in.
-        /// </summary>
-        public static string Google_sign_in {
-            get {
-                return ResourceManager.GetString("Google sign-in", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Google sign-in didn&apos;t complete..
-        /// </summary>
-        public static string Google_sign_in_didn_t_complete_ {
-            get {
-                return ResourceManager.GetString("Google sign-in didn't complete.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Granted By.
-        /// </summary>
-        public static string Granted_By {
-            get {
-                return ResourceManager.GetString("Granted By", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Hello {0},.
-        /// </summary>
-        public static string Hello__0__ {
-            get {
-                return ResourceManager.GetString("Hello {0},", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Hello,.
-        /// </summary>
-        public static string Hello_ {
-            get {
-                return ResourceManager.GetString("Hello,", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Help a user recover their authenticator.
-        /// </summary>
-        public static string Help_a_user_recover_their_authenticator {
-            get {
-                return ResourceManager.GetString("Help a user recover their authenticator", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Hide.
-        /// </summary>
-        public static string Hide {
-            get {
-                return ResourceManager.GetString("Hide", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Hide code.
-        /// </summary>
-        public static string Hide_code {
-            get {
-                return ResourceManager.GetString("Hide code", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Holiday.
-        /// </summary>
-        public static string Holiday {
-            get {
-                return ResourceManager.GetString("Holiday", resourceCulture);
             }
         }
         
@@ -2239,87 +763,6 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to I&apos;ve signed in.
-        /// </summary>
-        public static string I_ve_signed_in {
-            get {
-                return ResourceManager.GetString("I've signed in", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to ID.
-        /// </summary>
-        public static string ID {
-            get {
-                return ResourceManager.GetString("ID", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to If the button does not work, copy this link into your browser:.
-        /// </summary>
-        public static string If_the_button_does_not_work__copy_this_link_into_your_browser_ {
-            get {
-                return ResourceManager.GetString("If the button does not work, copy this link into your browser:", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to If the saved address is eligible, check its inbox. Wait before requesting another link..
-        /// </summary>
-        public static string If_the_saved_address_is_eligible__check_its_inbox__Wait_before_requesting_another_link_ {
-            get {
-                return ResourceManager.GetString("If the saved address is eligible, check its inbox. Wait before requesting another link.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to If the user lost or replaced their phone, use Recover authenticator instead: it keeps MFA on. Turn MFA off only when you have confirmed that the user asked for it. Record the support ticket or a short note below; Shift saves it for audit..
-        /// </summary>
-        public static string If_the_user_lost_or_replaced_their_phone__use_Recover_authenticator_instead__it_keeps_MFA_on__Turn_MFA_off_only_when_you_have_confirmed_that_the_user_asked_for_it__Record_the_support_ticket_or_a_short_note_below__Shift_saves_it_for_audit_ {
-            get {
-                return ResourceManager.GetString("If the user lost or replaced their phone, use Recover authenticator instead: it keeps MFA on. Turn MFA off only when you have confirmed that the user asked for it. Record the support ticket or a short note below; Shift saves it for audit.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to If this link has expired, request a new one..
-        /// </summary>
-        public static string If_this_link_has_expired__request_a_new_one_ {
-            get {
-                return ResourceManager.GetString("If this link has expired, request a new one.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to If this was not you, contact your administrator now: your email address may be on the wrong account..
-        /// </summary>
-        public static string If_this_was_not_you__contact_your_administrator_now__your_email_address_may_be_on_the_wrong_account_ {
-            get {
-                return ResourceManager.GetString("If this was not you, contact your administrator now: your email address may be on the wrong account.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to If you did not ask for this, you can ignore this email. Nothing about your account has changed..
-        /// </summary>
-        public static string If_you_did_not_ask_for_this__you_can_ignore_this_email__Nothing_about_your_account_has_changed_ {
-            get {
-                return ResourceManager.GetString("If you did not ask for this, you can ignore this email. Nothing about your account has changed.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to If you did not request this email, you can ignore it. Keep this link private and do not forward this email..
-        /// </summary>
-        public static string If_you_did_not_request_this_email__you_can_ignore_it__Keep_this_link_private_and_do_not_forward_this_email_ {
-            get {
-                return ResourceManager.GetString("If you did not request this email, you can ignore it. Keep this link private and do not forward this email.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Import.
         /// </summary>
         public static string Import {
@@ -2343,15 +786,6 @@ namespace ShiftSoftwareLocalization.Identity {
         public static string Integration_ID {
             get {
                 return ResourceManager.GetString("Integration ID", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Invalid code.
-        /// </summary>
-        public static string Invalid_code {
-            get {
-                return ResourceManager.GetString("Invalid code", resourceCulture);
             }
         }
         
@@ -2383,47 +817,11 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Invalid token.
-        /// </summary>
-        public static string Invalid_token {
-            get {
-                return ResourceManager.GetString("Invalid token", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Issue recovery code.
-        /// </summary>
-        public static string Issue_recovery_code {
-            get {
-                return ResourceManager.GetString("Issue recovery code", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Issuing a recovery code disables the old authenticator. Local sign-in waits until the user completes recovery. The generated recovery code is separate from this note; give it to the verified person privately..
-        /// </summary>
-        public static string Issuing_a_recovery_code_disables_the_old_authenticator__Local_sign_in_waits_until_the_user_completes_recovery__The_generated_recovery_code_is_separate_from_this_note__give_it_to_the_verified_person_privately_ {
-            get {
-                return ResourceManager.GetString("Issuing a recovery code disables the old authenticator. Local sign-in waits until the user completes recovery. The generated recovery code is separate from this note; give it to the verified person privately.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Last Seen.
         /// </summary>
         public static string Last_Seen {
             get {
                 return ResourceManager.GetString("Last Seen", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Last used.
-        /// </summary>
-        public static string Last_used {
-            get {
-                return ResourceManager.GetString("Last used", resourceCulture);
             }
         }
         
@@ -2437,38 +835,11 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Latitude must be between -90 and 90.
-        /// </summary>
-        public static string Latitude_must_be_between__90_and_90 {
-            get {
-                return ResourceManager.GetString("Latitude must be between -90 and 90", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Leave this list empty to make the holiday apply to the whole branch. Add a group to limit it to some departments and brands..
-        /// </summary>
-        public static string Leave_this_list_empty_to_make_the_holiday_apply_to_the_whole_branch__Add_a_group_to_limit_it_to_some_departments_and_brands_ {
-            get {
-                return ResourceManager.GetString("Leave this list empty to make the holiday apply to the whole branch. Add a group to limit it to some departments and brands.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Legal Name.
         /// </summary>
         public static string Legal_Name {
             get {
                 return ResourceManager.GetString("Legal Name", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Linked sign-in accounts.
-        /// </summary>
-        public static string Linked_sign_in_accounts {
-            get {
-                return ResourceManager.GetString("Linked sign-in accounts", resourceCulture);
             }
         }
         
@@ -2482,65 +853,11 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Logo.
-        /// </summary>
-        public static string Logo {
-            get {
-                return ResourceManager.GetString("Logo", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Longitude.
         /// </summary>
         public static string Longitude {
             get {
                 return ResourceManager.GetString("Longitude", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Longitude must be between -180 and 180.
-        /// </summary>
-        public static string Longitude_must_be_between__180_and_180 {
-            get {
-                return ResourceManager.GetString("Longitude must be between -180 and 180", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Look for a password reset email in your inbox. It may take a few minutes to arrive. Check your spam folder too..
-        /// </summary>
-        public static string Look_for_a_password_reset_email_in_your_inbox__It_may_take_a_few_minutes_to_arrive__Check_your_spam_folder_too_ {
-            get {
-                return ResourceManager.GetString("Look for a password reset email in your inbox. It may take a few minutes to arrive. Check your spam folder too.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Look for a verification email in your inbox. It may take a few minutes to arrive. Check your spam folder too..
-        /// </summary>
-        public static string Look_for_a_verification_email_in_your_inbox__It_may_take_a_few_minutes_to_arrive__Check_your_spam_folder_too_ {
-            get {
-                return ResourceManager.GetString("Look for a verification email in your inbox. It may take a few minutes to arrive. Check your spam folder too.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Matching access trees.
-        /// </summary>
-        public static string Matching_access_trees {
-            get {
-                return ResourceManager.GetString("Matching access trees", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Matching users.
-        /// </summary>
-        public static string Matching_users {
-            get {
-                return ResourceManager.GetString("Matching users", resourceCulture);
             }
         }
         
@@ -2554,123 +871,6 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Maximum.
-        /// </summary>
-        public static string Maximum {
-            get {
-                return ResourceManager.GetString("Maximum", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Members still in this team: {0} ({1} in total). Remove them from the team before you delete it..
-        /// </summary>
-        public static string Members_still_in_this_team___0____1__in_total___Remove_them_from_the_team_before_you_delete_it_ {
-            get {
-                return ResourceManager.GetString("Members still in this team: {0} ({1} in total). Remove them from the team before you delete it.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to MFA cannot be turned off here. It may be mandatory on this system, or you lack the Manage MFA Recovery permission. For your own account, use your profile..
-        /// </summary>
-        public static string MFA_cannot_be_turned_off_here__It_may_be_mandatory_on_this_system__or_you_lack_the_Manage_MFA_Recovery_permission__For_your_own_account__use_your_profile_ {
-            get {
-                return ResourceManager.GetString("MFA cannot be turned off here. It may be mandatory on this system, or you lack the Manage MFA Recovery permission. For your own account, use your profile.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to MFA is off.
-        /// </summary>
-        public static string MFA_is_off {
-            get {
-                return ResourceManager.GetString("MFA is off", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to MFA is required on this system, so it cannot be turned off..
-        /// </summary>
-        public static string MFA_is_required_on_this_system__so_it_cannot_be_turned_off_ {
-            get {
-                return ResourceManager.GetString("MFA is required on this system, so it cannot be turned off.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to MFA turned off.
-        /// </summary>
-        public static string MFA_turned_off {
-            get {
-                return ResourceManager.GetString("MFA turned off", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to MFA was already off.
-        /// </summary>
-        public static string MFA_was_already_off {
-            get {
-                return ResourceManager.GetString("MFA was already off", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Microsoft.
-        /// </summary>
-        public static string Microsoft {
-            get {
-                return ResourceManager.GetString("Microsoft", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Microsoft didn&apos;t confirm this account&apos;s email..
-        /// </summary>
-        public static string Microsoft_didn_t_confirm_this_account_s_email_ {
-            get {
-                return ResourceManager.GetString("Microsoft didn't confirm this account's email.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Microsoft sign-in.
-        /// </summary>
-        public static string Microsoft_sign_in {
-            get {
-                return ResourceManager.GetString("Microsoft sign-in", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Microsoft sign-in didn&apos;t complete..
-        /// </summary>
-        public static string Microsoft_sign_in_didn_t_complete_ {
-            get {
-                return ResourceManager.GetString("Microsoft sign-in didn't complete.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Minimum.
-        /// </summary>
-        public static string Minimum {
-            get {
-                return ResourceManager.GetString("Minimum", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Mobile App.
-        /// </summary>
-        public static string Mobile_App {
-            get {
-                return ResourceManager.GetString("Mobile App", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Mobile Photos.
         /// </summary>
         public static string Mobile_Photos {
@@ -2680,38 +880,11 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Mon.
-        /// </summary>
-        public static string Mon {
-            get {
-                return ResourceManager.GetString("Mon", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to more.
-        /// </summary>
-        public static string more {
-            get {
-                return ResourceManager.GetString("more", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Name.
         /// </summary>
         public static string Name {
             get {
                 return ResourceManager.GetString("Name", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Never use a code someone sent you in a message, an email or a call..
-        /// </summary>
-        public static string Never_use_a_code_someone_sent_you_in_a_message__an_email_or_a_call_ {
-            get {
-                return ResourceManager.GetString("Never use a code someone sent you in a message, an email or a call.", resourceCulture);
             }
         }
         
@@ -2743,51 +916,6 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to No access trees match this access..
-        /// </summary>
-        public static string No_access_trees_match_this_access_ {
-            get {
-                return ResourceManager.GetString("No access trees match this access.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to No account uses this Google account&apos;s email..
-        /// </summary>
-        public static string No_account_uses_this_Google_account_s_email_ {
-            get {
-                return ResourceManager.GetString("No account uses this Google account's email.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to No account uses this Microsoft account&apos;s email..
-        /// </summary>
-        public static string No_account_uses_this_Microsoft_account_s_email_ {
-            get {
-                return ResourceManager.GetString("No account uses this Microsoft account's email.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to No authenticator app (TOTP).
-        /// </summary>
-        public static string No_authenticator_app__TOTP_ {
-            get {
-                return ResourceManager.GetString("No authenticator app (TOTP)", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to No Google account has signed in yet..
-        /// </summary>
-        public static string No_Google_account_has_signed_in_yet_ {
-            get {
-                return ResourceManager.GetString("No Google account has signed in yet.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to No Items found..
         /// </summary>
         public static string No_Items_found_ {
@@ -2797,155 +925,11 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to No Microsoft account has signed in yet..
-        /// </summary>
-        public static string No_Microsoft_account_has_signed_in_yet_ {
-            get {
-                return ResourceManager.GetString("No Microsoft account has signed in yet.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to No Microsoft or Google account has signed in yet..
-        /// </summary>
-        public static string No_Microsoft_or_Google_account_has_signed_in_yet_ {
-            get {
-                return ResourceManager.GetString("No Microsoft or Google account has signed in yet.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to No results..
-        /// </summary>
-        public static string No_results_ {
-            get {
-                return ResourceManager.GetString("No results.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to No users match this access..
-        /// </summary>
-        public static string No_users_match_this_access_ {
-            get {
-                return ResourceManager.GetString("No users match this access.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Not asked for while device sign-in is allowed..
-        /// </summary>
-        public static string Not_asked_for_while_device_sign_in_is_allowed_ {
-            get {
-                return ResourceManager.GetString("Not asked for while device sign-in is allowed.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Not Found.
-        /// </summary>
-        public static string Not_Found {
-            get {
-                return ResourceManager.GetString("Not Found", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Not set up.
-        /// </summary>
-        public static string Not_set_up {
-            get {
-                return ResourceManager.GetString("Not set up", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Nothing changed on your phone..
-        /// </summary>
-        public static string Nothing_changed_on_your_phone_ {
-            get {
-                return ResourceManager.GetString("Nothing changed on your phone.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Ok.
         /// </summary>
         public static string Ok {
             get {
                 return ResourceManager.GetString("Ok", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Only an administrator can change your username..
-        /// </summary>
-        public static string Only_an_administrator_can_change_your_username_ {
-            get {
-                return ResourceManager.GetString("Only an administrator can change your username.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Only continue if you&apos;re in front of it and it shows this code:.
-        /// </summary>
-        public static string Only_continue_if_you_re_in_front_of_it_and_it_shows_this_code_ {
-            get {
-                return ResourceManager.GetString("Only continue if you're in front of it and it shows this code:", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Open your authenticator app and enter the 6-digit code it shows for this account..
-        /// </summary>
-        public static string Open_your_authenticator_app_and_enter_the_6_digit_code_it_shows_for_this_account_ {
-            get {
-                return ResourceManager.GetString("Open your authenticator app and enter the 6-digit code it shows for this account.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Opening this page does not verify your email. Confirm that this email address belongs to you..
-        /// </summary>
-        public static string Opening_this_page_does_not_verify_your_email__Confirm_that_this_email_address_belongs_to_you_ {
-            get {
-                return ResourceManager.GetString("Opening this page does not verify your email. Confirm that this email address belongs to you.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Opt out.
-        /// </summary>
-        public static string Opt_out {
-            get {
-                return ResourceManager.GetString("Opt out", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Opt out of MFA.
-        /// </summary>
-        public static string Opt_out_of_MFA {
-            get {
-                return ResourceManager.GetString("Opt out of MFA", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Opting out could not be confirmed. Sign in again to check whether MFA is still on..
-        /// </summary>
-        public static string Opting_out_could_not_be_confirmed__Sign_in_again_to_check_whether_MFA_is_still_on_ {
-            get {
-                return ResourceManager.GetString("Opting out could not be confirmed. Sign in again to check whether MFA is still on.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to or.
-        /// </summary>
-        public static string or {
-            get {
-                return ResourceManager.GetString("or", resourceCulture);
             }
         }
         
@@ -2986,78 +970,6 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Password changed.
-        /// </summary>
-        public static string Password_changed {
-            get {
-                return ResourceManager.GetString("Password changed", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Password changed. Additional account verification is required before signing in..
-        /// </summary>
-        public static string Password_changed__Additional_account_verification_is_required_before_signing_in_ {
-            get {
-                return ResourceManager.GetString("Password changed. Additional account verification is required before signing in.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Password Length.
-        /// </summary>
-        public static string Password_Length {
-            get {
-                return ResourceManager.GetString("Password Length", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Password Reset Results.
-        /// </summary>
-        public static string Password_Reset_Results {
-            get {
-                return ResourceManager.GetString("Password Reset Results", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Password reset. Sign in with your new password..
-        /// </summary>
-        public static string Password_reset__Sign_in_with_your_new_password_ {
-            get {
-                return ResourceManager.GetString("Password reset. Sign in with your new password.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Passwords must match..
-        /// </summary>
-        public static string Passwords_must_match_ {
-            get {
-                return ResourceManager.GetString("Passwords must match.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Permissions.
-        /// </summary>
-        public static string Permissions {
-            get {
-                return ResourceManager.GetString("Permissions", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Personal account.
-        /// </summary>
-        public static string Personal_account {
-            get {
-                return ResourceManager.GetString("Personal account", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Phone.
         /// </summary>
         public static string Phone {
@@ -3067,65 +979,11 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Phone Numbers.
-        /// </summary>
-        public static string Phone_Numbers {
-            get {
-                return ResourceManager.GetString("Phone Numbers", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Photos.
         /// </summary>
         public static string Photos {
             get {
                 return ResourceManager.GetString("Photos", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Pick a company.
-        /// </summary>
-        public static string Pick_a_company {
-            get {
-                return ResourceManager.GetString("Pick a company", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Pick at least one branch.
-        /// </summary>
-        public static string Pick_at_least_one_branch {
-            get {
-                return ResourceManager.GetString("Pick at least one branch", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Pick at least one brand.
-        /// </summary>
-        public static string Pick_at_least_one_brand {
-            get {
-                return ResourceManager.GetString("Pick at least one brand", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Pick at least one day.
-        /// </summary>
-        public static string Pick_at_least_one_day {
-            get {
-                return ResourceManager.GetString("Pick at least one day", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Pick at least one department.
-        /// </summary>
-        public static string Pick_at_least_one_department {
-            get {
-                return ResourceManager.GetString("Pick at least one department", resourceCulture);
             }
         }
         
@@ -3184,15 +1042,6 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Priority.
-        /// </summary>
-        public static string Priority {
-            get {
-                return ResourceManager.GetString("Priority", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Profile.
         /// </summary>
         public static string Profile {
@@ -3216,87 +1065,6 @@ namespace ShiftSoftwareLocalization.Identity {
         public static string Read {
             get {
                 return ResourceManager.GetString("Read", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Read the sign-in guide.
-        /// </summary>
-        public static string Read_the_sign_in_guide {
-            get {
-                return ResourceManager.GetString("Read the sign-in guide", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Recover authenticator.
-        /// </summary>
-        public static string Recover_authenticator {
-            get {
-                return ResourceManager.GetString("Recover authenticator", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Recover your authenticator app.
-        /// </summary>
-        public static string Recover_your_authenticator_app {
-            get {
-                return ResourceManager.GetString("Recover your authenticator app", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Recovery code.
-        /// </summary>
-        public static string Recovery_code {
-            get {
-                return ResourceManager.GetString("Recovery code", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Recovery code issued.
-        /// </summary>
-        public static string Recovery_code_issued {
-            get {
-                return ResourceManager.GetString("Recovery code issued", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Recovery could not be verified. Check your password and recovery code, or ask the administrator for a new code..
-        /// </summary>
-        public static string Recovery_could_not_be_verified__Check_your_password_and_recovery_code__or_ask_the_administrator_for_a_new_code_ {
-            get {
-                return ResourceManager.GetString("Recovery could not be verified. Check your password and recovery code, or ask the administrator for a new code.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Recovery issuance could not be confirmed. Check your permission and sign in again. A lost response may require issuing a new code..
-        /// </summary>
-        public static string Recovery_issuance_could_not_be_confirmed__Check_your_permission_and_sign_in_again__A_lost_response_may_require_issuing_a_new_code_ {
-            get {
-                return ResourceManager.GetString("Recovery issuance could not be confirmed. Check your permission and sign in again. A lost response may require issuing a new code.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Recovery required.
-        /// </summary>
-        public static string Recovery_required {
-            get {
-                return ResourceManager.GetString("Recovery required", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Recovery required: this user cannot sign in until they recover their authenticator app.
-        /// </summary>
-        public static string Recovery_required__this_user_cannot_sign_in_until_they_recover_their_authenticator_app {
-            get {
-                return ResourceManager.GetString("Recovery required: this user cannot sign in until they recover their authenticator app", resourceCulture);
             }
         }
         
@@ -3328,15 +1096,6 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Region Feature is locked.
-        /// </summary>
-        public static string Region_Feature_is_locked {
-            get {
-                return ResourceManager.GetString("Region Feature is locked", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Region List.
         /// </summary>
         public static string Region_List {
@@ -3351,51 +1110,6 @@ namespace ShiftSoftwareLocalization.Identity {
         public static string Regions {
             get {
                 return ResourceManager.GetString("Regions", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Repeat Every N Weeks.
-        /// </summary>
-        public static string Repeat_Every_N_Weeks {
-            get {
-                return ResourceManager.GetString("Repeat Every N Weeks", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Replace authenticator.
-        /// </summary>
-        public static string Replace_authenticator {
-            get {
-                return ResourceManager.GetString("Replace authenticator", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Replace your authenticator.
-        /// </summary>
-        public static string Replace_your_authenticator {
-            get {
-                return ResourceManager.GetString("Replace your authenticator", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Request a new link.
-        /// </summary>
-        public static string Request_a_new_link {
-            get {
-                return ResourceManager.GetString("Request a new link", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Request failed.
-        /// </summary>
-        public static string Request_failed {
-            get {
-                return ResourceManager.GetString("Request failed", resourceCulture);
             }
         }
         
@@ -3418,137 +1132,11 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Reset TOTP.
-        /// </summary>
-        public static string Reset_TOTP {
-            get {
-                return ResourceManager.GetString("Reset TOTP", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Reset your password.
-        /// </summary>
-        public static string Reset_your_password {
-            get {
-                return ResourceManager.GetString("Reset your password", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Resetting password….
-        /// </summary>
-        public static string Resetting_password… {
-            get {
-                return ResourceManager.GetString("Resetting password…", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Restore two-factor authentication (MFA) using your current password and an admin recovery code..
-        /// </summary>
-        public static string Restore_two_factor_authentication__MFA__using_your_current_password_and_an_admin_recovery_code_ {
-            get {
-                return ResourceManager.GetString("Restore two-factor authentication (MFA) using your current password and an admin recovery code.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Retry.
-        /// </summary>
-        public static string Retry {
-            get {
-                return ResourceManager.GetString("Retry", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Return to login.
-        /// </summary>
-        public static string Return_to_login {
-            get {
-                return ResourceManager.GetString("Return to login", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Reverse TypeAuth Lookup.
-        /// </summary>
-        public static string Reverse_TypeAuth_Lookup {
-            get {
-                return ResourceManager.GetString("Reverse TypeAuth Lookup", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Sat.
-        /// </summary>
-        public static string Sat {
-            get {
-                return ResourceManager.GetString("Sat", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Save.
         /// </summary>
         public static string Save {
             get {
                 return ResourceManager.GetString("Save", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Scan the QR code.
-        /// </summary>
-        public static string Scan_the_QR_code {
-            get {
-                return ResourceManager.GetString("Scan the QR code", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Scan the QR code with your authenticator app, then enter the 6-digit code it shows to finish setup..
-        /// </summary>
-        public static string Scan_the_QR_code_with_your_authenticator_app__then_enter_the_6_digit_code_it_shows_to_finish_setup_ {
-            get {
-                return ResourceManager.GetString("Scan the QR code with your authenticator app, then enter the 6-digit code it shows to finish setup.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Scan this code with your authenticator app, or enter the setup key by hand. Then enter the 6-digit code the app shows..
-        /// </summary>
-        public static string Scan_this_code_with_your_authenticator_app__or_enter_the_setup_key_by_hand__Then_enter_the_6_digit_code_the_app_shows_ {
-            get {
-                return ResourceManager.GetString("Scan this code with your authenticator app, or enter the setup key by hand. Then enter the 6-digit code the app shows.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Search.
-        /// </summary>
-        public static string Search {
-            get {
-                return ResourceManager.GetString("Search", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Search by value.
-        /// </summary>
-        public static string Search_by_value {
-            get {
-                return ResourceManager.GetString("Search by value", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Searched one row at a time.
-        /// </summary>
-        public static string Searched_one_row_at_a_time {
-            get {
-                return ResourceManager.GetString("Searched one row at a time", resourceCulture);
             }
         }
         
@@ -3580,33 +1168,6 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Send a verification link to this address.
-        /// </summary>
-        public static string Send_a_verification_link_to_this_address {
-            get {
-                return ResourceManager.GetString("Send a verification link to this address", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Send Email Verification.
-        /// </summary>
-        public static string Send_Email_Verification {
-            get {
-                return ResourceManager.GetString("Send Email Verification", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Send email verification link.
-        /// </summary>
-        public static string Send_email_verification_link {
-            get {
-                return ResourceManager.GetString("Send email verification link", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Send login info to the user.
         /// </summary>
         public static string Send_login_info_to_the_user {
@@ -3616,47 +1177,11 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Send password reset link.
-        /// </summary>
-        public static string Send_password_reset_link {
-            get {
-                return ResourceManager.GetString("Send password reset link", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Send reset link.
-        /// </summary>
-        public static string Send_reset_link {
-            get {
-                return ResourceManager.GetString("Send reset link", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Send Reset Password Link.
         /// </summary>
         public static string Send_Reset_Password_Link {
             get {
                 return ResourceManager.GetString("Send Reset Password Link", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Send verification link.
-        /// </summary>
-        public static string Send_verification_link {
-            get {
-                return ResourceManager.GetString("Send verification link", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Sending request….
-        /// </summary>
-        public static string Sending_request… {
-            get {
-                return ResourceManager.GetString("Sending request…", resourceCulture);
             }
         }
         
@@ -3697,78 +1222,6 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Set the start and end times.
-        /// </summary>
-        public static string Set_the_start_and_end_times {
-            get {
-                return ResourceManager.GetString("Set the start and end times", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Set up authenticator.
-        /// </summary>
-        public static string Set_up_authenticator {
-            get {
-                return ResourceManager.GetString("Set up authenticator", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Set up your authenticator.
-        /// </summary>
-        public static string Set_up_your_authenticator {
-            get {
-                return ResourceManager.GetString("Set up your authenticator", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Setup could not be confirmed. Sign in again to check which authenticator is active..
-        /// </summary>
-        public static string Setup_could_not_be_confirmed__Sign_in_again_to_check_which_authenticator_is_active_ {
-            get {
-                return ResourceManager.GetString("Setup could not be confirmed. Sign in again to check which authenticator is active.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Setup key.
-        /// </summary>
-        public static string Setup_key {
-            get {
-                return ResourceManager.GetString("Setup key", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Shift Groups.
-        /// </summary>
-        public static string Shift_Groups {
-            get {
-                return ResourceManager.GetString("Shift Groups", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Shift Title.
-        /// </summary>
-        public static string Shift_Title {
-            get {
-                return ResourceManager.GetString("Shift Title", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Shifts.
-        /// </summary>
-        public static string Shifts {
-            get {
-                return ResourceManager.GetString("Shifts", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Short Code.
         /// </summary>
         public static string Short_Code {
@@ -3787,164 +1240,11 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Show.
-        /// </summary>
-        public static string Show {
-            get {
-                return ResourceManager.GetString("Show", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Sign in a device.
-        /// </summary>
-        public static string Sign_in_a_device {
-            get {
-                return ResourceManager.GetString("Sign in a device", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Sign in again before changing this account..
-        /// </summary>
-        public static string Sign_in_again_before_changing_this_account_ {
-            get {
-                return ResourceManager.GetString("Sign in again before changing this account.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Sign in again before issuing a recovery code..
-        /// </summary>
-        public static string Sign_in_again_before_issuing_a_recovery_code_ {
-            get {
-                return ResourceManager.GetString("Sign in again before issuing a recovery code.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Sign in again before turning off MFA..
-        /// </summary>
-        public static string Sign_in_again_before_turning_off_MFA_ {
-            get {
-                return ResourceManager.GetString("Sign in again before turning off MFA.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Sign in again with your password to continue..
-        /// </summary>
-        public static string Sign_in_again_with_your_password_to_continue_ {
-            get {
-                return ResourceManager.GetString("Sign in again with your password to continue.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Sign in the device.
-        /// </summary>
-        public static string Sign_in_the_device {
-            get {
-                return ResourceManager.GetString("Sign in the device", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Sign in with Google.
-        /// </summary>
-        public static string Sign_in_with_Google {
-            get {
-                return ResourceManager.GetString("Sign in with Google", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Sign in with Microsoft.
-        /// </summary>
-        public static string Sign_in_with_Microsoft {
-            get {
-                return ResourceManager.GetString("Sign in with Microsoft", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Sign in with your username and password instead..
-        /// </summary>
-        public static string Sign_in_with_your_username_and_password_instead_ {
-            get {
-                return ResourceManager.GetString("Sign in with your username and password instead.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Sign in with your username and password, or ask your administrator to put this email on your account..
-        /// </summary>
-        public static string Sign_in_with_your_username_and_password__or_ask_your_administrator_to_put_this_email_on_your_account_ {
-            get {
-                return ResourceManager.GetString("Sign in with your username and password, or ask your administrator to put this email on your account.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Sign-in could not be completed. Try again..
-        /// </summary>
-        public static string Sign_in_could_not_be_completed__Try_again_ {
-            get {
-                return ResourceManager.GetString("Sign-in could not be completed. Try again.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Sign-in details.
-        /// </summary>
-        public static string Sign_in_details {
-            get {
-                return ResourceManager.GetString("Sign-in details", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Signature.
         /// </summary>
         public static string Signature {
             get {
                 return ResourceManager.GetString("Signature", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Signing in a device is unavailable here..
-        /// </summary>
-        public static string Signing_in_a_device_is_unavailable_here_ {
-            get {
-                return ResourceManager.GetString("Signing in a device is unavailable here.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Signing in….
-        /// </summary>
-        public static string Signing_in… {
-            get {
-                return ResourceManager.GetString("Signing in…", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Skip Cycles.
-        /// </summary>
-        public static string Skip_Cycles {
-            get {
-                return ResourceManager.GetString("Skip Cycles", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Someone asked to reset the password of your account. Your account has no password to reset: it signs in with your organization&apos;s Microsoft account. On the sign-in page, choose Sign in with Microsoft..
-        /// </summary>
-        public static string Someone_asked_to_reset_the_password_of_your_account__Your_account_has_no_password_to_reset__it_signs_in_with_your_organization_s_Microsoft_account__On_the_sign_in_page__choose_Sign_in_with_Microsoft_ {
-            get {
-                return ResourceManager.GetString("Someone asked to reset the password of your account. Your account has no password to reset: it signs in with your organization's Microsoft account. On the sign-in page, choose Sign in with Microsoft.", resourceCulture);
             }
         }
         
@@ -3963,60 +1263,6 @@ namespace ShiftSoftwareLocalization.Identity {
         public static string Standard_Working_Hours {
             get {
                 return ResourceManager.GetString("Standard Working Hours", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Start Date.
-        /// </summary>
-        public static string Start_Date {
-            get {
-                return ResourceManager.GetString("Start Date", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Start Time.
-        /// </summary>
-        public static string Start_Time {
-            get {
-                return ResourceManager.GetString("Start Time", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Sun.
-        /// </summary>
-        public static string Sun {
-            get {
-                return ResourceManager.GetString("Sun", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Support ticket or identity-check note.
-        /// </summary>
-        public static string Support_ticket_or_identity_check_note {
-            get {
-                return ResourceManager.GetString("Support ticket or identity-check note", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Tag.
-        /// </summary>
-        public static string Tag {
-            get {
-                return ResourceManager.GetString("Tag", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Tags.
-        /// </summary>
-        public static string Tags {
-            get {
-                return ResourceManager.GetString("Tags", resourceCulture);
             }
         }
         
@@ -4075,87 +1321,6 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to That {0} account isn&apos;t this account&apos;s. Sign in with the {0} account you use to sign in here..
-        /// </summary>
-        public static string That__0__account_isn_t_this_account_s__Sign_in_with_the__0__account_you_use_to_sign_in_here_ {
-            get {
-                return ResourceManager.GetString("That {0} account isn't this account's. Sign in with the {0} account you use to sign in here.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to That code is not complete. Enter the 8 letters shown on the device..
-        /// </summary>
-        public static string That_code_is_not_complete__Enter_the_8_letters_shown_on_the_device_ {
-            get {
-                return ResourceManager.GetString("That code is not complete. Enter the 8 letters shown on the device.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to That code was not accepted. Wait for a new code and try again..
-        /// </summary>
-        public static string That_code_was_not_accepted__Wait_for_a_new_code_and_try_again_ {
-            get {
-                return ResourceManager.GetString("That code was not accepted. Wait for a new code and try again.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to That Microsoft account can&apos;t confirm this account. Sign in with your organization&apos;s Microsoft account for this account..
-        /// </summary>
-        public static string That_Microsoft_account_can_t_confirm_this_account__Sign_in_with_your_organization_s_Microsoft_account_for_this_account_ {
-            get {
-                return ResourceManager.GetString("That Microsoft account can't confirm this account. Sign in with your organization's Microsoft account for this account.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to That password or code was not accepted. Try again..
-        /// </summary>
-        public static string That_password_or_code_was_not_accepted__Try_again_ {
-            get {
-                return ResourceManager.GetString("That password or code was not accepted. Try again.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The {0} account {1} just signed in to your account. From now on it can sign in without your password..
-        /// </summary>
-        public static string The__0__account__1__just_signed_in_to_your_account__From_now_on_it_can_sign_in_without_your_password_ {
-            get {
-                return ResourceManager.GetString("The {0} account {1} just signed in to your account. From now on it can sign in without your password.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The {0} sign-in didn&apos;t complete. Try again..
-        /// </summary>
-        public static string The__0__sign_in_didn_t_complete__Try_again_ {
-            get {
-                return ResourceManager.GetString("The {0} sign-in didn't complete. Try again.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The {0} sign-in took too long. Try again..
-        /// </summary>
-        public static string The__0__sign_in_took_too_long__Try_again_ {
-            get {
-                return ResourceManager.GetString("The {0} sign-in took too long. Try again.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The {0} window was closed. Try again..
-        /// </summary>
-        public static string The__0__window_was_closed__Try_again_ {
-            get {
-                return ResourceManager.GetString("The {0} window was closed. Try again.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to the access tree name {0} already exists..
         /// </summary>
         public static string the_access_tree_name__0__already_exists_ {
@@ -4183,42 +1348,6 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to The change could not be confirmed. The link may have expired or been replaced. Request a new link; if you just reset your password, try signing in with the new password first..
-        /// </summary>
-        public static string The_change_could_not_be_confirmed__The_link_may_have_expired_or_been_replaced__Request_a_new_link__if_you_just_reset_your_password__try_signing_in_with_the_new_password_first_ {
-            get {
-                return ResourceManager.GetString("The change could not be confirmed. The link may have expired or been replaced. Request a new link; if you just reset your password, try signing in with the new password first.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The change could not be saved. Please wait and try again..
-        /// </summary>
-        public static string The_change_could_not_be_saved__Please_wait_and_try_again_ {
-            get {
-                return ResourceManager.GetString("The change could not be saved. Please wait and try again.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The device gets this account&apos;s full access: everything it can see and do, in every app, not just on this device. It stays signed in until the account&apos;s password changes or device sign-in is turned off for it..
-        /// </summary>
-        public static string The_device_gets_this_account_s_full_access__everything_it_can_see_and_do__in_every_app__not_just_on_this_device__It_stays_signed_in_until_the_account_s_password_changes_or_device_sign_in_is_turned_off_for_it_ {
-            get {
-                return ResourceManager.GetString("The device gets this account's full access: everything it can see and do, in every app, not just on this device. It stays signed in until the account's password changes or device sign-in is turned off for it.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The device will not be signed in with this code..
-        /// </summary>
-        public static string The_device_will_not_be_signed_in_with_this_code_ {
-            get {
-                return ResourceManager.GetString("The device will not be signed in with this code.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to The email {0} exist.
         /// </summary>
         public static string The_email__0__exist {
@@ -4228,110 +1357,11 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to The end date cannot be before the start date.
-        /// </summary>
-        public static string The_end_date_cannot_be_before_the_start_date {
-            get {
-                return ResourceManager.GetString("The end date cannot be before the start date", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The end time must be different from the start time.
-        /// </summary>
-        public static string The_end_time_must_be_different_from_the_start_time {
-            get {
-                return ResourceManager.GetString("The end time must be different from the start time", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The Integration ID {0} already exists.
-        /// </summary>
-        public static string The_Integration_ID__0__already_exists {
-            get {
-                return ResourceManager.GetString("The Integration ID {0} already exists", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The link could not be opened. Please reopen it and try again..
-        /// </summary>
-        public static string The_link_could_not_be_opened__Please_reopen_it_and_try_again_ {
-            get {
-                return ResourceManager.GetString("The link could not be opened. Please reopen it and try again.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The number of skipped cycles cannot be negative.
-        /// </summary>
-        public static string The_number_of_skipped_cycles_cannot_be_negative {
-            get {
-                return ResourceManager.GetString("The number of skipped cycles cannot be negative", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The number of weeks must be at least 1.
-        /// </summary>
-        public static string The_number_of_weeks_must_be_at_least_1 {
-            get {
-                return ResourceManager.GetString("The number of weeks must be at least 1", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The operation could not be completed. Sign in again to check your password; a lost response may follow a completed change..
-        /// </summary>
-        public static string The_operation_could_not_be_completed__Sign_in_again_to_check_your_password__a_lost_response_may_follow_a_completed_change_ {
-            get {
-                return ResourceManager.GetString("The operation could not be completed. Sign in again to check your password; a lost response may follow a completed change.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to The password cannot be the same as the Current Password.
         /// </summary>
         public static string The_password_cannot_be_the_same_as_the_Current_Password {
             get {
                 return ResourceManager.GetString("The password cannot be the same as the Current Password", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The password contains characters that are not allowed.
-        /// </summary>
-        public static string The_password_contains_characters_that_are_not_allowed {
-            get {
-                return ResourceManager.GetString("The password contains characters that are not allowed", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The Password for ({0}) users has been reseted..
-        /// </summary>
-        public static string The_Password_for___0___users_has_been_reseted_ {
-            get {
-                return ResourceManager.GetString("The Password for ({0}) users has been reseted.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The password length must be at least {0}.
-        /// </summary>
-        public static string The_password_length_must_be_at_least__0_ {
-            get {
-                return ResourceManager.GetString("The password length must be at least {0}", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The password must be at least 15 characters long.
-        /// </summary>
-        public static string The_password_must_be_at_least_15_characters_long {
-            get {
-                return ResourceManager.GetString("The password must be at least 15 characters long", resourceCulture);
             }
         }
         
@@ -4363,110 +1393,11 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to The password must not be longer than 128 characters.
-        /// </summary>
-        public static string The_password_must_not_be_longer_than_128_characters {
-            get {
-                return ResourceManager.GetString("The password must not be longer than 128 characters", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The password or authenticator code was not accepted. Check it and try again..
-        /// </summary>
-        public static string The_password_or_authenticator_code_was_not_accepted__Check_it_and_try_again_ {
-            get {
-                return ResourceManager.GetString("The password or authenticator code was not accepted. Check it and try again.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to The phone {0} exist.
         /// </summary>
         public static string The_phone__0__exist {
             get {
                 return ResourceManager.GetString("The phone {0} exist", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The Phone for ({0}) users has been verified..
-        /// </summary>
-        public static string The_Phone_for___0___users_has_been_verified_ {
-            get {
-                return ResourceManager.GetString("The Phone for ({0}) users has been verified.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The priority cannot be negative.
-        /// </summary>
-        public static string The_priority_cannot_be_negative {
-            get {
-                return ResourceManager.GetString("The priority cannot be negative", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The recovery service is unavailable. Wait a moment and try again..
-        /// </summary>
-        public static string The_recovery_service_is_unavailable__Wait_a_moment_and_try_again_ {
-            get {
-                return ResourceManager.GetString("The recovery service is unavailable. Wait a moment and try again.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The Redirect URI cannot end with / or /Auth/Token.
-        /// </summary>
-        public static string The_Redirect_URI_cannot_end_with___or__Auth_Token {
-            get {
-                return ResourceManager.GetString("The Redirect URI cannot end with / or /Auth/Token", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The request could not be completed. Check your session and Users write permission before sending links..
-        /// </summary>
-        public static string The_request_could_not_be_completed__Check_your_session_and_Users_write_permission_before_sending_links_ {
-            get {
-                return ResourceManager.GetString("The request could not be completed. Check your session and Users write permission before sending links.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The request could not be completed. Please try again..
-        /// </summary>
-        public static string The_request_could_not_be_completed__Please_try_again_ {
-            get {
-                return ResourceManager.GetString("The request could not be completed. Please try again.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The send could not be confirmed. Check the recipient&apos;s inbox, wait and request a fresh link..
-        /// </summary>
-        public static string The_send_could_not_be_confirmed__Check_the_recipient_s_inbox__wait_and_request_a_fresh_link_ {
-            get {
-                return ResourceManager.GetString("The send could not be confirmed. Check the recipient's inbox, wait and request a fresh link.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The send could not be confirmed. Check your inbox, wait and retry; sign in again if your session is no longer accepted..
-        /// </summary>
-        public static string The_send_could_not_be_confirmed__Check_your_inbox__wait_and_retry__sign_in_again_if_your_session_is_no_longer_accepted_ {
-            get {
-                return ResourceManager.GetString("The send could not be confirmed. Check your inbox, wait and retry; sign in again if your session is no longer accepted.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The service is unavailable. Wait a moment and try again..
-        /// </summary>
-        public static string The_service_is_unavailable__Wait_a_moment_and_try_again_ {
-            get {
-                return ResourceManager.GetString("The service is unavailable. Wait a moment and try again.", resourceCulture);
             }
         }
         
@@ -4480,47 +1411,11 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to The user now signs in with their password only..
-        /// </summary>
-        public static string The_user_now_signs_in_with_their_password_only_ {
-            get {
-                return ResourceManager.GetString("The user now signs in with their password only.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The user signs in with their username and password..
-        /// </summary>
-        public static string The_user_signs_in_with_their_username_and_password_ {
-            get {
-                return ResourceManager.GetString("The user signs in with their username and password.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The user was saved, but the verification send could not be confirmed. Check the recipient&apos;s inbox, wait and request a fresh link..
-        /// </summary>
-        public static string The_user_was_saved__but_the_verification_send_could_not_be_confirmed__Check_the_recipient_s_inbox__wait_and_request_a_fresh_link_ {
-            get {
-                return ResourceManager.GetString("The user was saved, but the verification send could not be confirmed. Check the recipient's inbox, wait and request a fresh link.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to The user will be redirected to.
         /// </summary>
         public static string The_user_will_be_redirected_to {
             get {
                 return ResourceManager.GetString("The user will be redirected to", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The user will sign in with their password only and is signed out on every device. They can set up an authenticator again from their profile..
-        /// </summary>
-        public static string The_user_will_sign_in_with_their_password_only_and_is_signed_out_on_every_device__They_can_set_up_an_authenticator_again_from_their_profile_ {
-            get {
-                return ResourceManager.GetString("The user will sign in with their password only and is signed out on every device. They can set up an authenticator again from their profile.", resourceCulture);
             }
         }
         
@@ -4534,245 +1429,11 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to The verification link send throw email for ({0}) users..
-        /// </summary>
-        public static string The_verification_link_send_throw_email_for___0___users_ {
-            get {
-                return ResourceManager.GetString("The verification link send throw email for ({0}) users.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to They enter their password again, with this code..
-        /// </summary>
-        public static string They_enter_their_password_again__with_this_code_ {
-            get {
-                return ResourceManager.GetString("They enter their password again, with this code.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to They set up a new authenticator app..
-        /// </summary>
-        public static string They_set_up_a_new_authenticator_app_ {
-            get {
-                return ResourceManager.GetString("They set up a new authenticator app.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to This access tree has changes that you can not make.
-        /// </summary>
-        public static string This_access_tree_has_changes_that_you_can_not_make {
-            get {
-                return ResourceManager.GetString("This access tree has changes that you can not make", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to This account can&apos;t be used to sign in devices. An administrator can allow it..
-        /// </summary>
-        public static string This_account_can_t_be_used_to_sign_in_devices__An_administrator_can_allow_it_ {
-            get {
-                return ResourceManager.GetString("This account can't be used to sign in devices. An administrator can allow it.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to This account can&apos;t sign in..
-        /// </summary>
-        public static string This_account_can_t_sign_in_ {
-            get {
-                return ResourceManager.GetString("This account can't sign in.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to This account changed meanwhile. Close this window, open the user again and retry..
-        /// </summary>
-        public static string This_account_changed_meanwhile__Close_this_window__open_the_user_again_and_retry_ {
-            get {
-                return ResourceManager.GetString("This account changed meanwhile. Close this window, open the user again and retry.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to This account has a step to finish first. Sign in with it normally once, then try again..
-        /// </summary>
-        public static string This_account_has_a_step_to_finish_first__Sign_in_with_it_normally_once__then_try_again_ {
-            get {
-                return ResourceManager.GetString("This account has a step to finish first. Sign in with it normally once, then try again.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to This account is deleted, so its MFA cannot be changed..
-        /// </summary>
-        public static string This_account_is_deleted__so_its_MFA_cannot_be_changed_ {
-            get {
-                return ResourceManager.GetString("This account is deleted, so its MFA cannot be changed.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to This account is inactive or deleted, so its authenticator cannot be recovered..
-        /// </summary>
-        public static string This_account_is_inactive_or_deleted__so_its_authenticator_cannot_be_recovered_ {
-            get {
-                return ResourceManager.GetString("This account is inactive or deleted, so its authenticator cannot be recovered.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to This account signs in with Microsoft through its organization, so it can&apos;t have a password or device sign-in..
-        /// </summary>
-        public static string This_account_signs_in_with_Microsoft_through_its_organization__so_it_can_t_have_a_password_or_device_sign_in_ {
-            get {
-                return ResourceManager.GetString("This account signs in with Microsoft through its organization, so it can't have a password or device sign-in.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to This address will be saved unverified..
-        /// </summary>
-        public static string This_address_will_be_saved_unverified_ {
-            get {
-                return ResourceManager.GetString("This address will be saved unverified.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to This also ends the recovery the user is waiting for. A recovery code already given to them stops working..
-        /// </summary>
-        public static string This_also_ends_the_recovery_the_user_is_waiting_for__A_recovery_code_already_given_to_them_stops_working_ {
-            get {
-                return ResourceManager.GetString("This also ends the recovery the user is waiting for. A recovery code already given to them stops working.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to This app doesn&apos;t offer Microsoft sign-in yet, so your account can&apos;t sign in here..
-        /// </summary>
-        public static string This_app_doesn_t_offer_Microsoft_sign_in_yet__so_your_account_can_t_sign_in_here_ {
-            get {
-                return ResourceManager.GetString("This app doesn't offer Microsoft sign-in yet, so your account can't sign in here.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to This code can&apos;t be used.
-        /// </summary>
-        public static string This_code_can_t_be_used {
-            get {
-                return ResourceManager.GetString("This code can't be used", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to This code has expired. Start again on the device..
-        /// </summary>
-        public static string This_code_has_expired__Start_again_on_the_device_ {
-            get {
-                return ResourceManager.GetString("This code has expired. Start again on the device.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to This code was already used to sign the device in..
-        /// </summary>
-        public static string This_code_was_already_used_to_sign_the_device_in_ {
-            get {
-                return ResourceManager.GetString("This code was already used to sign the device in.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to This code was refused. Start again on the device..
-        /// </summary>
-        public static string This_code_was_refused__Start_again_on_the_device_ {
-            get {
-                return ResourceManager.GetString("This code was refused. Start again on the device.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to This device can&apos;t be signed in here..
-        /// </summary>
-        public static string This_device_can_t_be_signed_in_here_ {
-            get {
-                return ResourceManager.GetString("This device can't be signed in here.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to This email address is verified.
         /// </summary>
         public static string This_email_address_is_verified {
             get {
                 return ResourceManager.GetString("This email address is verified", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to This field is required..
-        /// </summary>
-        public static string This_field_is_required_ {
-            get {
-                return ResourceManager.GetString("This field is required.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to This isn&apos;t it.
-        /// </summary>
-        public static string This_isn_t_it {
-            get {
-                return ResourceManager.GetString("This isn't it", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to This link can&apos;t be used.
-        /// </summary>
-        public static string This_link_can_t_be_used {
-            get {
-                return ResourceManager.GetString("This link can't be used", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to This link expires at {0}..
-        /// </summary>
-        public static string This_link_expires_at__0__ {
-            get {
-                return ResourceManager.GetString("This link expires at {0}.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to This link is invalid, expired or has been replaced. Request a new link..
-        /// </summary>
-        public static string This_link_is_invalid__expired_or_has_been_replaced__Request_a_new_link_ {
-            get {
-                return ResourceManager.GetString("This link is invalid, expired or has been replaced. Request a new link.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to This password is too common or based on the username.
-        /// </summary>
-        public static string This_password_is_too_common_or_based_on_the_username {
-            get {
-                return ResourceManager.GetString("This password is too common or based on the username", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to This password is too common or based on your username. Choose another..
-        /// </summary>
-        public static string This_password_is_too_common_or_based_on_your_username__Choose_another_ {
-            get {
-                return ResourceManager.GetString("This password is too common or based on your username. Choose another.", resourceCulture);
             }
         }
         
@@ -4786,281 +1447,11 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to This user cannot sign in until they recover their authenticator app with a recovery code from an administrator..
-        /// </summary>
-        public static string This_user_cannot_sign_in_until_they_recover_their_authenticator_app_with_a_recovery_code_from_an_administrator_ {
-            get {
-                return ResourceManager.GetString("This user cannot sign in until they recover their authenticator app with a recovery code from an administrator.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to This user changed meanwhile. Reload the user and try again..
-        /// </summary>
-        public static string This_user_changed_meanwhile__Reload_the_user_and_try_again_ {
-            get {
-                return ResourceManager.GetString("This user changed meanwhile. Reload the user and try again.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to This user holds accesses that you don&apos;t hold, so you can not change their username, password, sign-in, email, phone or status.
+        ///   Looks up a localized string similar to This user holds accesses that you don't hold, so you can not change their username, password, sign-in, email, phone or status.
         /// </summary>
         public static string This_user_holds_accesses_that_you_don_t_hold__so_you_can_not_change_their_username__password__sign_in__email__phone_or_status {
             get {
                 return ResourceManager.GetString("This user holds accesses that you don't hold, so you can not change their username, password, sign-in, email, phone or status", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to This user&apos;s email is on an organization domain that signs in with Microsoft. The user has no password and no device sign-in, and confirms with Microsoft..
-        /// </summary>
-        public static string This_user_s_email_is_on_an_organization_domain_that_signs_in_with_Microsoft__The_user_has_no_password_and_no_device_sign_in__and_confirms_with_Microsoft_ {
-            get {
-                return ResourceManager.GetString("This user's email is on an organization domain that signs in with Microsoft. The user has no password and no device sign-in, and confirms with Microsoft.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to This value is not valid..
-        /// </summary>
-        public static string This_value_is_not_valid_ {
-            get {
-                return ResourceManager.GetString("This value is not valid.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to This value is too long..
-        /// </summary>
-        public static string This_value_is_too_long_ {
-            get {
-                return ResourceManager.GetString("This value is too long.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to This value is too short..
-        /// </summary>
-        public static string This_value_is_too_short_ {
-            get {
-                return ResourceManager.GetString("This value is too short.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Thu.
-        /// </summary>
-        public static string Thu {
-            get {
-                return ResourceManager.GetString("Thu", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Title.
-        /// </summary>
-        public static string Title {
-            get {
-                return ResourceManager.GetString("Title", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Today.
-        /// </summary>
-        public static string Today {
-            get {
-                return ResourceManager.GetString("Today", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Too many attempts. Cancel and try again later..
-        /// </summary>
-        public static string Too_many_attempts__Cancel_and_try_again_later_ {
-            get {
-                return ResourceManager.GetString("Too many attempts. Cancel and try again later.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Too many attempts. Wait a few minutes and try again..
-        /// </summary>
-        public static string Too_many_attempts__Wait_a_few_minutes_and_try_again_ {
-            get {
-                return ResourceManager.GetString("Too many attempts. Wait a few minutes and try again.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to TOTP.
-        /// </summary>
-        public static string TOTP {
-            get {
-                return ResourceManager.GetString("TOTP", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to TOTP Authentication was reset for ({0}) users..
-        /// </summary>
-        public static string TOTP_Authentication_was_reset_for___0___users_ {
-            get {
-                return ResourceManager.GetString("TOTP Authentication was reset for ({0}) users.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Try again.
-        /// </summary>
-        public static string Try_again {
-            get {
-                return ResourceManager.GetString("Try again", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Try again in a moment. If the problem continues, share this error reference with your administrator..
-        /// </summary>
-        public static string Try_again_in_a_moment__If_the_problem_continues__share_this_error_reference_with_your_administrator_ {
-            get {
-                return ResourceManager.GetString("Try again in a moment. If the problem continues, share this error reference with your administrator.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Try again, or get help accessing your account..
-        /// </summary>
-        public static string Try_again__or_get_help_accessing_your_account_ {
-            get {
-                return ResourceManager.GetString("Try again, or get help accessing your account.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Try again. If the problem continues, share this error reference with your administrator..
-        /// </summary>
-        public static string Try_again__If_the_problem_continues__share_this_error_reference_with_your_administrator_ {
-            get {
-                return ResourceManager.GetString("Try again. If the problem continues, share this error reference with your administrator.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Tue.
-        /// </summary>
-        public static string Tue {
-            get {
-                return ResourceManager.GetString("Tue", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Turn off MFA.
-        /// </summary>
-        public static string Turn_off_MFA {
-            get {
-                return ResourceManager.GetString("Turn off MFA", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Turn off MFA for this user.
-        /// </summary>
-        public static string Turn_off_MFA_for_this_user {
-            get {
-                return ResourceManager.GetString("Turn off MFA for this user", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Turning off MFA could not be confirmed. Open the user again to see whether it is still on..
-        /// </summary>
-        public static string Turning_off_MFA_could_not_be_confirmed__Open_the_user_again_to_see_whether_it_is_still_on_ {
-            get {
-                return ResourceManager.GetString("Turning off MFA could not be confirmed. Open the user again to see whether it is still on.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Two Factor Code.
-        /// </summary>
-        public static string Two_Factor_Code {
-            get {
-                return ResourceManager.GetString("Two Factor Code", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Two-factor authentication QR code.
-        /// </summary>
-        public static string Two_factor_authentication_QR_code {
-            get {
-                return ResourceManager.GetString("Two-factor authentication QR code", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Type.
-        /// </summary>
-        public static string Type {
-            get {
-                return ResourceManager.GetString("Type", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Unauthorized.
-        /// </summary>
-        public static string Unauthorized {
-            get {
-                return ResourceManager.GetString("Unauthorized", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Use 15–128 characters. Spaces and Unicode are allowed. Choose a different password that is not common or based on your username..
-        /// </summary>
-        public static string Use_15–128_characters__Spaces_and_Unicode_are_allowed__Choose_a_different_password_that_is_not_common_or_based_on_your_username_ {
-            get {
-                return ResourceManager.GetString("Use 15–128 characters. Spaces and Unicode are allowed. Choose a different password that is not common or based on your username.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Use the contact change flow to change your email or phone..
-        /// </summary>
-        public static string Use_the_contact_change_flow_to_change_your_email_or_phone_ {
-            get {
-                return ResourceManager.GetString("Use the contact change flow to change your email or phone.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Use the link below to choose a new password. Opening the link alone does not change your password..
-        /// </summary>
-        public static string Use_the_link_below_to_choose_a_new_password__Opening_the_link_alone_does_not_change_your_password_ {
-            get {
-                return ResourceManager.GetString("Use the link below to choose a new password. Opening the link alone does not change your password.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Use the link below, then choose Verify my email to confirm this email address. Opening the link alone makes no changes..
-        /// </summary>
-        public static string Use_the_link_below__then_choose_Verify_my_email_to_confirm_this_email_address__Opening_the_link_alone_makes_no_changes_ {
-            get {
-                return ResourceManager.GetString("Use the link below, then choose Verify my email to confirm this email address. Opening the link alone makes no changes.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Use your own profile to change your own account..
-        /// </summary>
-        public static string Use_your_own_profile_to_change_your_own_account_ {
-            get {
-                return ResourceManager.GetString("Use your own profile to change your own account.", resourceCulture);
             }
         }
         
@@ -5083,15 +1474,6 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to User guide.
-        /// </summary>
-        public static string User_guide {
-            get {
-                return ResourceManager.GetString("User guide", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to User is locked down for {0} minutes.
         /// </summary>
         public static string User_is_lockdown_for__0__minutes {
@@ -5110,29 +1492,11 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to User not found.
-        /// </summary>
-        public static string User_not_found {
-            get {
-                return ResourceManager.GetString("User not found", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Username.
         /// </summary>
         public static string Username {
             get {
                 return ResourceManager.GetString("Username", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Username or email.
-        /// </summary>
-        public static string Username_or_email {
-            get {
-                return ResourceManager.GetString("Username or email", resourceCulture);
             }
         }
         
@@ -5146,56 +1510,11 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Username or password is incorrect..
-        /// </summary>
-        public static string Username_or_password_is_incorrect_ {
-            get {
-                return ResourceManager.GetString("Username or password is incorrect.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Username, password and account access.
-        /// </summary>
-        public static string Username__password_and_account_access {
-            get {
-                return ResourceManager.GetString("Username, password and account access", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Users.
         /// </summary>
         public static string Users {
             get {
                 return ResourceManager.GetString("Users", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Users who hold at least this number.
-        /// </summary>
-        public static string Users_who_hold_at_least_this_number {
-            get {
-                return ResourceManager.GetString("Users who hold at least this number", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Users who still have this access tree: {0} ({1} in total). Remove it from them before you delete it..
-        /// </summary>
-        public static string Users_who_still_have_this_access_tree___0____1__in_total___Remove_it_from_them_before_you_delete_it_ {
-            get {
-                return ResourceManager.GetString("Users who still have this access tree: {0} ({1} in total). Remove it from them before you delete it.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Users whose value covers this text.
-        /// </summary>
-        public static string Users_whose_value_covers_this_text {
-            get {
-                return ResourceManager.GetString("Users whose value covers this text", resourceCulture);
             }
         }
         
@@ -5209,56 +1528,11 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Value.
-        /// </summary>
-        public static string Value {
-            get {
-                return ResourceManager.GetString("Value", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Verification could not be confirmed. The link may have expired or been replaced. Request a new link..
-        /// </summary>
-        public static string Verification_could_not_be_confirmed__The_link_may_have_expired_or_been_replaced__Request_a_new_link_ {
-            get {
-                return ResourceManager.GetString("Verification could not be confirmed. The link may have expired or been replaced. Request a new link.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Verification links requested. Eligible recipients should check their saved email inboxes..
-        /// </summary>
-        public static string Verification_links_requested__Eligible_recipients_should_check_their_saved_email_inboxes_ {
-            get {
-                return ResourceManager.GetString("Verification links requested. Eligible recipients should check their saved email inboxes.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Verify.
-        /// </summary>
-        public static string Verify {
-            get {
-                return ResourceManager.GetString("Verify", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Verify Emails.
         /// </summary>
         public static string Verify_Emails {
             get {
                 return ResourceManager.GetString("Verify Emails", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Verify my email.
-        /// </summary>
-        public static string Verify_my_email {
-            get {
-                return ResourceManager.GetString("Verify my email", resourceCulture);
             }
         }
         
@@ -5272,155 +1546,11 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Verify your email.
-        /// </summary>
-        public static string Verify_your_email {
-            get {
-                return ResourceManager.GetString("Verify your email", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Verify your email address.
-        /// </summary>
-        public static string Verify_your_email_address {
-            get {
-                return ResourceManager.GetString("Verify your email address", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Verify your saved email address before signing in..
-        /// </summary>
-        public static string Verify_your_saved_email_address_before_signing_in_ {
-            get {
-                return ResourceManager.GetString("Verify your saved email address before signing in.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Verifying….
-        /// </summary>
-        public static string Verifying… {
-            get {
-                return ResourceManager.GetString("Verifying…", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to View Effective Permissions.
-        /// </summary>
-        public static string View_Effective_Permissions {
-            get {
-                return ResourceManager.GetString("View Effective Permissions", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Waiting for the {0} sign-in. Finish it in the {0} window..
-        /// </summary>
-        public static string Waiting_for_the__0__sign_in__Finish_it_in_the__0__window_ {
-            get {
-                return ResourceManager.GetString("Waiting for the {0} sign-in. Finish it in the {0} window.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to We couldn&apos;t find that code. Check the code on the device and try again..
-        /// </summary>
-        public static string We_couldn_t_find_that_code__Check_the_code_on_the_device_and_try_again_ {
-            get {
-                return ResourceManager.GetString("We couldn't find that code. Check the code on the device and try again.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to We couldn&apos;t reach the sign-in service..
-        /// </summary>
-        public static string We_couldn_t_reach_the_sign_in_service_ {
-            get {
-                return ResourceManager.GetString("We couldn't reach the sign-in service.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to We couldn&apos;t reach the sign-in service. Try again..
-        /// </summary>
-        public static string We_couldn_t_reach_the_sign_in_service__Try_again_ {
-            get {
-                return ResourceManager.GetString("We couldn't reach the sign-in service. Try again.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to We couldn&apos;t sign you in..
-        /// </summary>
-        public static string We_couldn_t_sign_you_in_ {
-            get {
-                return ResourceManager.GetString("We couldn't sign you in.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Website.
         /// </summary>
         public static string Website {
             get {
                 return ResourceManager.GetString("Website", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Wed.
-        /// </summary>
-        public static string Wed {
-            get {
-                return ResourceManager.GetString("Wed", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Weekend Groups.
-        /// </summary>
-        public static string Weekend_Groups {
-            get {
-                return ResourceManager.GetString("Weekend Groups", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Weekend Rules.
-        /// </summary>
-        public static string Weekend_Rules {
-            get {
-                return ResourceManager.GetString("Weekend Rules", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Which account should {0} use?.
-        /// </summary>
-        public static string Which_account_should__0__use_ {
-            get {
-                return ResourceManager.GetString("Which account should {0} use?", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Work or school account.
-        /// </summary>
-        public static string Work_or_school_account {
-            get {
-                return ResourceManager.GetString("Work or school account", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Workday.
-        /// </summary>
-        public static string Workday {
-            get {
-                return ResourceManager.GetString("Workday", resourceCulture);
             }
         }
         
@@ -5443,168 +1573,6 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to You are still signed in on this device. Other devices will need to sign in again..
-        /// </summary>
-        public static string You_are_still_signed_in_on_this_device__Other_devices_will_need_to_sign_in_again_ {
-            get {
-                return ResourceManager.GetString("You are still signed in on this device. Other devices will need to sign in again.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to You can not grant.
-        /// </summary>
-        public static string You_can_not_grant {
-            get {
-                return ResourceManager.GetString("You can not grant", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to You can not remove.
-        /// </summary>
-        public static string You_can_not_remove {
-            get {
-                return ResourceManager.GetString("You can not remove", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to You do not have permission to change this account..
-        /// </summary>
-        public static string You_do_not_have_permission_to_change_this_account_ {
-            get {
-                return ResourceManager.GetString("You do not have permission to change this account.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to You do not have permission to use the Reverse TypeAuth Lookup..
-        /// </summary>
-        public static string You_do_not_have_permission_to_use_the_Reverse_TypeAuth_Lookup_ {
-            get {
-                return ResourceManager.GetString("You do not have permission to use the Reverse TypeAuth Lookup.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to You must change your password.
-        /// </summary>
-        public static string You_must_change_your_password {
-            get {
-                return ResourceManager.GetString("You must change your password", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to You must set up two-factor authentication to continue.
-        /// </summary>
-        public static string You_must_set_up_two_factor_authentication_to_continue {
-            get {
-                return ResourceManager.GetString("You must set up two-factor authentication to continue", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to You need the Manage MFA Recovery permission to issue a recovery code, and you cannot issue one for your own account..
-        /// </summary>
-        public static string You_need_the_Manage_MFA_Recovery_permission_to_issue_a_recovery_code__and_you_cannot_issue_one_for_your_own_account_ {
-            get {
-                return ResourceManager.GetString("You need the Manage MFA Recovery permission to issue a recovery code, and you cannot issue one for your own account.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to You now sign in with your password only. To use an authenticator again, choose Set up authenticator on your profile..
-        /// </summary>
-        public static string You_now_sign_in_with_your_password_only__To_use_an_authenticator_again__choose_Set_up_authenticator_on_your_profile_ {
-            get {
-                return ResourceManager.GetString("You now sign in with your password only. To use an authenticator again, choose Set up authenticator on your profile.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Your account is not available for this change..
-        /// </summary>
-        public static string Your_account_is_not_available_for_this_change_ {
-            get {
-                return ResourceManager.GetString("Your account is not available for this change.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Your account signs in with Microsoft.
-        /// </summary>
-        public static string Your_account_signs_in_with_Microsoft {
-            get {
-                return ResourceManager.GetString("Your account signs in with Microsoft", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Your account signs in with Microsoft through your organization. Manage your password and MFA there..
-        /// </summary>
-        public static string Your_account_signs_in_with_Microsoft_through_your_organization__Manage_your_password_and_MFA_there_ {
-            get {
-                return ResourceManager.GetString("Your account signs in with Microsoft through your organization. Manage your password and MFA there.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Your account signs in with Microsoft. Sign in again in the Microsoft window to confirm..
-        /// </summary>
-        public static string Your_account_signs_in_with_Microsoft__Sign_in_again_in_the_Microsoft_window_to_confirm_ {
-            get {
-                return ResourceManager.GetString("Your account signs in with Microsoft. Sign in again in the Microsoft window to confirm.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Your account signs in with your organization&apos;s Microsoft account..
-        /// </summary>
-        public static string Your_account_signs_in_with_your_organization_s_Microsoft_account_ {
-            get {
-                return ResourceManager.GetString("Your account signs in with your organization's Microsoft account.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Your authenticator and recovery requirements still apply after resetting your password..
-        /// </summary>
-        public static string Your_authenticator_and_recovery_requirements_still_apply_after_resetting_your_password_ {
-            get {
-                return ResourceManager.GetString("Your authenticator and recovery requirements still apply after resetting your password.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Your browser blocked the {0} window. Allow pop-ups for this site, then try again..
-        /// </summary>
-        public static string Your_browser_blocked_the__0__window__Allow_pop_ups_for_this_site__then_try_again_ {
-            get {
-                return ResourceManager.GetString("Your browser blocked the {0} window. Allow pop-ups for this site, then try again.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Your email is verified. You can now return to login..
-        /// </summary>
-        public static string Your_email_is_verified__You_can_now_return_to_login_ {
-            get {
-                return ResourceManager.GetString("Your email is verified. You can now return to login.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Your email is verified. You can now sign in..
-        /// </summary>
-        public static string Your_email_is_verified__You_can_now_sign_in_ {
-            get {
-                return ResourceManager.GetString("Your email is verified. You can now sign in.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Your input cannot be more than 255 characters.
         /// </summary>
         public static string Your_input_cannot_be_more_than_255_characters {
@@ -5623,24 +1591,6 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Your old authenticator no longer works. From now on, use the new app when you sign in..
-        /// </summary>
-        public static string Your_old_authenticator_no_longer_works__From_now_on__use_the_new_app_when_you_sign_in_ {
-            get {
-                return ResourceManager.GetString("Your old authenticator no longer works. From now on, use the new app when you sign in.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Your password.
-        /// </summary>
-        public static string Your_password {
-            get {
-                return ResourceManager.GetString("Your password", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Your password reseted successfully.
         /// </summary>
         public static string Your_password_reseted_successfully {
@@ -5650,29 +1600,344 @@ namespace ShiftSoftwareLocalization.Identity {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Your session has expired. Please log in again..
+        ///   Looks up a localized string similar to Your account signs in with Microsoft. Sign in again in the Microsoft window to confirm..
         /// </summary>
-        public static string Your_session_has_expired__Please_log_in_again_ {
+        public static string Your_account_signs_in_with_Microsoft__Sign_in_again_in_the_Microsoft_window_to_confirm_ {
             get {
-                return ResourceManager.GetString("Your session has expired. Please log in again.", resourceCulture);
+                return ResourceManager.GetString("Your account signs in with Microsoft. Sign in again in the Microsoft window to confirm.", resourceCulture);
             }
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Your session or account changed, or confirmation expired. Cancel and review your session before trying again..
+        ///   Looks up a localized string similar to I&apos;ve signed in.
         /// </summary>
-        public static string Your_session_or_account_changed__or_confirmation_expired__Cancel_and_review_your_session_before_trying_again_ {
+        public static string I_ve_signed_in {
             get {
-                return ResourceManager.GetString("Your session or account changed, or confirmation expired. Cancel and review your session before trying again.", resourceCulture);
+                return ResourceManager.GetString("I've signed in", resourceCulture);
             }
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Your sign-in is too old for this change. Sign in again and retry..
+        ///   Looks up a localized string similar to That Microsoft account can&apos;t confirm this account. Sign in with your organization&apos;s Microsoft account for this account..
         /// </summary>
-        public static string Your_sign_in_is_too_old_for_this_change__Sign_in_again_and_retry_ {
+        public static string That_Microsoft_account_can_t_confirm_this_account__Sign_in_with_your_organization_s_Microsoft_account_for_this_account_ {
             get {
-                return ResourceManager.GetString("Your sign-in is too old for this change. Sign in again and retry.", resourceCulture);
+                return ResourceManager.GetString("That Microsoft account can't confirm this account. Sign in with your organization's Microsoft account for this account.", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Your account signs in with Microsoft through your organization. Manage your password and MFA there..
+        /// </summary>
+        public static string Your_account_signs_in_with_Microsoft_through_your_organization__Manage_your_password_and_MFA_there_ {
+            get {
+                return ResourceManager.GetString("Your account signs in with Microsoft through your organization. Manage your password and MFA there.", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to This user&apos;s email is on an organization domain that signs in with Microsoft. The user has no password and no device sign-in, and confirms with Microsoft..
+        /// </summary>
+        public static string This_user_s_email_is_on_an_organization_domain_that_signs_in_with_Microsoft__The_user_has_no_password_and_no_device_sign_in__and_confirms_with_Microsoft_ {
+            get {
+                return ResourceManager.GetString("This user's email is on an organization domain that signs in with Microsoft. The user has no password and no device sign-in, and confirms with Microsoft.", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Your account signs in with your organization&apos;s Microsoft account..
+        /// </summary>
+        public static string Your_account_signs_in_with_your_organization_s_Microsoft_account_ {
+            get {
+                return ResourceManager.GetString("Your account signs in with your organization's Microsoft account.", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Choose Sign in with Microsoft. Your account has no password here..
+        /// </summary>
+        public static string Choose_Sign_in_with_Microsoft__Your_account_has_no_password_here_ {
+            get {
+                return ResourceManager.GetString("Choose Sign in with Microsoft. Your account has no password here.", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to This app doesn&apos;t offer Microsoft sign-in yet, so your account can&apos;t sign in here..
+        /// </summary>
+        public static string This_app_doesn_t_offer_Microsoft_sign_in_yet__so_your_account_can_t_sign_in_here_ {
+            get {
+                return ResourceManager.GetString("This app doesn\'t offer Microsoft sign-in yet, so your account can\'t sign in here.", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Choose Sign in with Microsoft and use your organization&apos;s account, not a personal or other account..
+        /// </summary>
+        public static string Choose_Sign_in_with_Microsoft_and_use_your_organization_s_account__not_a_personal_or_other_account_ {
+            get {
+                return ResourceManager.GetString("Choose Sign in with Microsoft and use your organization's account, not a personal or other account.", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to This account signs in with Microsoft through its organization, so it can&apos;t have a password or device sign-in..
+        /// </summary>
+        public static string This_account_signs_in_with_Microsoft_through_its_organization__so_it_can_t_have_a_password_or_device_sign_in_ {
+            get {
+                return ResourceManager.GetString("This account signs in with Microsoft through its organization, so it can't have a password or device sign-in.", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Waiting for the {0} sign-in. Finish it in the {0} window..
+        /// </summary>
+        public static string Waiting_for_the__0__sign_in__Finish_it_in_the__0__window_ {
+            get {
+                return ResourceManager.GetString("Waiting for the {0} sign-in. Finish it in the {0} window.", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Confirm with {0}.
+        /// </summary>
+        public static string Confirm_with__0_ {
+            get {
+                return ResourceManager.GetString("Confirm with {0}", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Your browser blocked the {0} window. Allow pop-ups for this site, then try again..
+        /// </summary>
+        public static string Your_browser_blocked_the__0__window__Allow_pop_ups_for_this_site__then_try_again_ {
+            get {
+                return ResourceManager.GetString("Your browser blocked the {0} window. Allow pop-ups for this site, then try again.", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The {0} window was closed. Try again..
+        /// </summary>
+        public static string The__0__window_was_closed__Try_again_ {
+            get {
+                return ResourceManager.GetString("The {0} window was closed. Try again.", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to That {0} account isn&apos;t this account&apos;s. Sign in with the {0} account you use to sign in here..
+        /// </summary>
+        public static string That__0__account_isn_t_this_account_s__Sign_in_with_the__0__account_you_use_to_sign_in_here_ {
+            get {
+                return ResourceManager.GetString("That {0} account isn't this account's. Sign in with the {0} account you use to sign in here.", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} didn&apos;t confirm that account&apos;s email address. Try another {0} account..
+        /// </summary>
+        public static string _0__didn_t_confirm_that_account_s_email_address__Try_another__0__account_ {
+            get {
+                return ResourceManager.GetString("{0} didn't confirm that account's email address. Try another {0} account.", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The {0} sign-in took too long. Try again..
+        /// </summary>
+        public static string The__0__sign_in_took_too_long__Try_again_ {
+            get {
+                return ResourceManager.GetString("The {0} sign-in took too long. Try again.", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} can&apos;t be reached right now. Try again later..
+        /// </summary>
+        public static string _0__can_t_be_reached_right_now__Try_again_later_ {
+            get {
+                return ResourceManager.GetString("{0} can't be reached right now. Try again later.", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The {0} sign-in didn&apos;t complete. Try again..
+        /// </summary>
+        public static string The__0__sign_in_didn_t_complete__Try_again_ {
+            get {
+                return ResourceManager.GetString("The {0} sign-in didn't complete. Try again.", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} hasn&apos;t confirmed the sign-in yet. Finish it in the {0} window, then try again..
+        /// </summary>
+        public static string _0__hasn_t_confirmed_the_sign_in_yet__Finish_it_in_the__0__window__then_try_again_ {
+            get {
+                return ResourceManager.GetString("{0} hasn't confirmed the sign-in yet. Finish it in the {0} window, then try again.", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to ACCOUNT SECURITY.
+        /// </summary>
+        public static string ACCOUNT_SECURITY {
+            get {
+                return ResourceManager.GetString("ACCOUNT SECURITY", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Verify your email address.
+        /// </summary>
+        public static string Verify_your_email_address {
+            get {
+                return ResourceManager.GetString("Verify your email address", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Use the link below, then choose Verify my email to confirm this email address. Opening the link alone makes no changes..
+        /// </summary>
+        public static string Use_the_link_below__then_choose_Verify_my_email_to_confirm_this_email_address__Opening_the_link_alone_makes_no_changes_ {
+            get {
+                return ResourceManager.GetString("Use the link below, then choose Verify my email to confirm this email address. Opening the link alone makes no changes.", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Use the link below to choose a new password. Opening the link alone does not change your password..
+        /// </summary>
+        public static string Use_the_link_below_to_choose_a_new_password__Opening_the_link_alone_does_not_change_your_password_ {
+            get {
+                return ResourceManager.GetString("Use the link below to choose a new password. Opening the link alone does not change your password.", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to This link expires at {0}..
+        /// </summary>
+        public static string This_link_expires_at__0__ {
+            get {
+                return ResourceManager.GetString("This link expires at {0}.", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to If this link has expired, request a new one..
+        /// </summary>
+        public static string If_this_link_has_expired__request_a_new_one_ {
+            get {
+                return ResourceManager.GetString("If this link has expired, request a new one.", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Hello,.
+        /// </summary>
+        public static string Hello_ {
+            get {
+                return ResourceManager.GetString("Hello,", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Hello {0},.
+        /// </summary>
+        public static string Hello__0__ {
+            get {
+                return ResourceManager.GetString("Hello {0},", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to If you did not request this email, you can ignore it. Keep this link private and do not forward this email..
+        /// </summary>
+        public static string If_you_did_not_request_this_email__you_can_ignore_it__Keep_this_link_private_and_do_not_forward_this_email_ {
+            get {
+                return ResourceManager.GetString("If you did not request this email, you can ignore it. Keep this link private and do not forward this email.", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to If the button does not work, copy this link into your browser:.
+        /// </summary>
+        public static string If_the_button_does_not_work__copy_this_link_into_your_browser_ {
+            get {
+                return ResourceManager.GetString("If the button does not work, copy this link into your browser:", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Your account signs in with Microsoft.
+        /// </summary>
+        public static string Your_account_signs_in_with_Microsoft {
+            get {
+                return ResourceManager.GetString("Your account signs in with Microsoft", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} sign-in linked to your account.
+        /// </summary>
+        public static string _0__sign_in_linked_to_your_account {
+            get {
+                return ResourceManager.GetString("{0} sign-in linked to your account", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to A {0} account just signed in to your account. From now on it can sign in without your password..
+        /// </summary>
+        public static string A__0__account_just_signed_in_to_your_account__From_now_on_it_can_sign_in_without_your_password_ {
+            get {
+                return ResourceManager.GetString("A {0} account just signed in to your account. From now on it can sign in without your password.", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The {0} account {1} just signed in to your account. From now on it can sign in without your password..
+        /// </summary>
+        public static string The__0__account__1__just_signed_in_to_your_account__From_now_on_it_can_sign_in_without_your_password_ {
+            get {
+                return ResourceManager.GetString("The {0} account {1} just signed in to your account. From now on it can sign in without your password.", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Someone asked to reset the password of your account. Your account has no password to reset: it signs in with your organization&apos;s Microsoft account. On the sign-in page, choose Sign in with Microsoft..
+        /// </summary>
+        public static string Someone_asked_to_reset_the_password_of_your_account__Your_account_has_no_password_to_reset__it_signs_in_with_your_organization_s_Microsoft_account__On_the_sign_in_page__choose_Sign_in_with_Microsoft_ {
+            get {
+                return ResourceManager.GetString("Someone asked to reset the password of your account. Your account has no password to reset: it signs in with your organization\'s Microsoft account. On the sign-in page, choose Sign in with Microsoft.", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to If you did not ask for this, you can ignore this email. Nothing about your account has changed..
+        /// </summary>
+        public static string If_you_did_not_ask_for_this__you_can_ignore_this_email__Nothing_about_your_account_has_changed_ {
+            get {
+                return ResourceManager.GetString("If you did not ask for this, you can ignore this email. Nothing about your account has changed.", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to If this was not you, contact your administrator now: your email address may be on the wrong account..
+        /// </summary>
+        public static string If_this_was_not_you__contact_your_administrator_now__your_email_address_may_be_on_the_wrong_account_ {
+            get {
+                return ResourceManager.GetString("If this was not you, contact your administrator now: your email address may be on the wrong account.", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Go to sign in.
+        /// </summary>
+        public static string Go_to_sign_in {
+            get {
+                return ResourceManager.GetString("Go to sign in", resourceCulture);
             }
         }
     }
