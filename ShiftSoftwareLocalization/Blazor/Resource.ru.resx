@@ -874,4 +874,19 @@
   <data name="TypeToConfirmInstruction" xml:space="preserve">
     <value>Введите "{0}" ниже для подтверждения</value>
   </data>
+  <data name="Density" xml:space="preserve">
+    <value>Плотность</value>
+  </data>
+  <data name="DensityBalanced" xml:space="preserve">
+    <value>Сбалансированная</value>
+  </data>
+  <data name="DensityComfortable" xml:space="preserve">
+    <value>Свободная</value>
+  </data>
+  <data name="DensityCompact" xml:space="preserve">
+    <value>Компактная</value>
+  </data>
+  <data name="DensityTouchNote" xml:space="preserve">
+    <value>На сенсорных экранах всегда используется свободная плотность.</value>
+  </data>
 </root>

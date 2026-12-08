@@ -823,4 +823,19 @@
   <data name="TypeToConfirmInstruction" xml:space="preserve">
     <value>اكتب "{0}" أدناه للتأكيد</value>
   </data>
+  <data name="Density" xml:space="preserve">
+    <value>كثافة العرض</value>
+  </data>
+  <data name="DensityBalanced" xml:space="preserve">
+    <value>متوازن</value>
+  </data>
+  <data name="DensityComfortable" xml:space="preserve">
+    <value>مريح</value>
+  </data>
+  <data name="DensityCompact" xml:space="preserve">
+    <value>مضغوط</value>
+  </data>
+  <data name="DensityTouchNote" xml:space="preserve">
+    <value>الشاشات اللمسية تستخدم دائماً الوضع المريح.</value>
+  </data>
 </root>

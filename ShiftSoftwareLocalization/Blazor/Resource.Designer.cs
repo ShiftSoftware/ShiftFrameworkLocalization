@@ -718,6 +718,51 @@ namespace ShiftSoftwareLocalization.Blazor {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Density
+        /// </summary>
+        public static string Density {
+            get {
+                return ResourceManager.GetString("Density", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Balanced
+        /// </summary>
+        public static string DensityBalanced {
+            get {
+                return ResourceManager.GetString("DensityBalanced", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Comfortable
+        /// </summary>
+        public static string DensityComfortable {
+            get {
+                return ResourceManager.GetString("DensityComfortable", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Compact
+        /// </summary>
+        public static string DensityCompact {
+            get {
+                return ResourceManager.GetString("DensityCompact", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Touch screens always use Comfortable.
+        /// </summary>
+        public static string DensityTouchNote {
+            get {
+                return ResourceManager.GetString("DensityTouchNote", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Close.
         /// </summary>
         public static string DialogDefaultCancel {

@@ -259,4 +259,19 @@
   <data name="TypeToConfirmInstruction" xml:space="preserve">
     <value>بۆ پشتڕاستکردنەوە لە خوارەوە "{0}" بنووسە</value>
   </data>
+  <data name="Density" xml:space="preserve">
+    <value>چڕی پیشاندان</value>
+  </data>
+  <data name="DensityBalanced" xml:space="preserve">
+    <value>هاوسەنگ</value>
+  </data>
+  <data name="DensityComfortable" xml:space="preserve">
+    <value>ئاسوودە</value>
+  </data>
+  <data name="DensityCompact" xml:space="preserve">
+    <value>چڕ</value>
+  </data>
+  <data name="DensityTouchNote" xml:space="preserve">
+    <value>شاشە دەستلێدراوەکان هەمیشە ئاسوودە بەکاردەهێنن.</value>
+  </data>
 </root>
