@@ -826,6 +826,9 @@
   <data name="Density" xml:space="preserve">
     <value>كثافة العرض</value>
   </data>
+  <data name="DensityAppDefault" xml:space="preserve">
+    <value>الافتراضي للتطبيق ({0})</value>
+  </data>
   <data name="DensityBalanced" xml:space="preserve">
     <value>متوازن</value>
   </data>

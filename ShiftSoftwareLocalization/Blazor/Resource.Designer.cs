@@ -727,6 +727,15 @@ namespace ShiftSoftwareLocalization.Blazor {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to App default ({0})
+        /// </summary>
+        public static string DensityAppDefault {
+            get {
+                return ResourceManager.GetString("DensityAppDefault", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Balanced
         /// </summary>
         public static string DensityBalanced {

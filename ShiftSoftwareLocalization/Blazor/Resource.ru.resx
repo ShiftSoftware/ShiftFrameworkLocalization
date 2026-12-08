@@ -877,6 +877,9 @@
   <data name="Density" xml:space="preserve">
     <value>Плотность</value>
   </data>
+  <data name="DensityAppDefault" xml:space="preserve">
+    <value>По умолчанию для приложения ({0})</value>
+  </data>
   <data name="DensityBalanced" xml:space="preserve">
     <value>Сбалансированная</value>
   </data>

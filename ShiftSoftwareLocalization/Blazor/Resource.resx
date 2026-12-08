@@ -887,6 +887,9 @@
   <data name="Density" xml:space="preserve">
     <value>Density</value>
   </data>
+  <data name="DensityAppDefault" xml:space="preserve">
+    <value>App default ({0})</value>
+  </data>
   <data name="DensityBalanced" xml:space="preserve">
     <value>Balanced</value>
   </data>
