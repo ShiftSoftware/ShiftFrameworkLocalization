@@ -1989,4 +1989,64 @@
   <data name="You do not have permission to use the Reverse TypeAuth Lookup." xml:space="preserve">
     <value>You do not have permission to use the Reverse TypeAuth Lookup.</value>
   </data>
+  <data name="Signed-in devices" xml:space="preserve">
+    <value>Signed-in devices</value>
+  </data>
+  <data name="Where this account is signed in. Sign out any device you don't recognize, then change your password." xml:space="preserve">
+    <value>Where this account is signed in. Sign out any device you don't recognize, then change your password.</value>
+  </data>
+  <data name="Where this user is signed in. Signing out a device makes it sign in again." xml:space="preserve">
+    <value>Where this user is signed in. Signing out a device makes it sign in again.</value>
+  </data>
+  <data name="No device is signed in." xml:space="preserve">
+    <value>No device is signed in.</value>
+  </data>
+  <data name="Unknown browser" xml:space="preserve">
+    <value>Unknown browser</value>
+  </data>
+  <data name="This device" xml:space="preserve">
+    <value>This device</value>
+  </data>
+  <data name="Signed in" xml:space="preserve">
+    <value>Signed in</value>
+  </data>
+  <data name="Sign out" xml:space="preserve">
+    <value>Sign out</value>
+  </data>
+  <data name="Sign out this device? It has to sign in again." xml:space="preserve">
+    <value>Sign out this device? It has to sign in again.</value>
+  </data>
+  <data name="Sign out every other device? Each has to sign in again. This device stays signed in." xml:space="preserve">
+    <value>Sign out every other device? Each has to sign in again. This device stays signed in.</value>
+  </data>
+  <data name="Sign this user out everywhere? Every device has to sign in again." xml:space="preserve">
+    <value>Sign this user out everywhere? Every device has to sign in again.</value>
+  </data>
+  <data name="Sign out every other device" xml:space="preserve">
+    <value>Sign out every other device</value>
+  </data>
+  <data name="Sign out everywhere" xml:space="preserve">
+    <value>Sign out everywhere</value>
+  </data>
+  <data name="That device had already signed out." xml:space="preserve">
+    <value>That device had already signed out.</value>
+  </data>
+  <data name="The device is signed out." xml:space="preserve">
+    <value>The device is signed out.</value>
+  </data>
+  <data name="Every other device is signed out." xml:space="preserve">
+    <value>Every other device is signed out.</value>
+  </data>
+  <data name="The user is signed out everywhere." xml:space="preserve">
+    <value>The user is signed out everywhere.</value>
+  </data>
+  <data name="Sign in again, then try again." xml:space="preserve">
+    <value>Sign in again, then try again.</value>
+  </data>
+  <data name="You can't sign out this user's devices. You need the right to edit users, and your own devices are signed out from your profile." xml:space="preserve">
+    <value>You can't sign out this user's devices. You need the right to edit users, and your own devices are signed out from your profile.</value>
+  </data>
+  <data name="The devices could not be signed out. Sign in again, then try again." xml:space="preserve">
+    <value>The devices could not be signed out. Sign in again, then try again.</value>
+  </data>
 </root>

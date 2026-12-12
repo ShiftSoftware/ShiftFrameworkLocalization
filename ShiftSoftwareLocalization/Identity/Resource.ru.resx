@@ -1972,4 +1972,64 @@
   <data name="You do not have permission to use the Reverse TypeAuth Lookup." xml:space="preserve">
     <value>У вас нет разрешения на использование обратного поиска TypeAuth.</value>
   </data>
+  <data name="Signed-in devices" xml:space="preserve">
+    <value>Устройства, на которых выполнен вход</value>
+  </data>
+  <data name="Where this account is signed in. Sign out any device you don't recognize, then change your password." xml:space="preserve">
+    <value>Где выполнен вход в этот аккаунт. Выйдите на любом устройстве, которое вы не узнаёте, а затем смените пароль.</value>
+  </data>
+  <data name="Where this user is signed in. Signing out a device makes it sign in again." xml:space="preserve">
+    <value>Где этот пользователь выполнил вход. После выхода устройству придётся войти снова.</value>
+  </data>
+  <data name="No device is signed in." xml:space="preserve">
+    <value>Ни на одном устройстве не выполнен вход.</value>
+  </data>
+  <data name="Unknown browser" xml:space="preserve">
+    <value>Неизвестный браузер</value>
+  </data>
+  <data name="This device" xml:space="preserve">
+    <value>Это устройство</value>
+  </data>
+  <data name="Signed in" xml:space="preserve">
+    <value>Вход выполнен</value>
+  </data>
+  <data name="Sign out" xml:space="preserve">
+    <value>Выйти</value>
+  </data>
+  <data name="Sign out this device? It has to sign in again." xml:space="preserve">
+    <value>Выйти на этом устройстве? На нём придётся войти снова.</value>
+  </data>
+  <data name="Sign out every other device? Each has to sign in again. This device stays signed in." xml:space="preserve">
+    <value>Выйти на всех остальных устройствах? На каждом придётся войти снова. На этом устройстве вход сохранится.</value>
+  </data>
+  <data name="Sign this user out everywhere? Every device has to sign in again." xml:space="preserve">
+    <value>Выполнить выход этого пользователя везде? На каждом устройстве придётся войти снова.</value>
+  </data>
+  <data name="Sign out every other device" xml:space="preserve">
+    <value>Выйти на всех остальных устройствах</value>
+  </data>
+  <data name="Sign out everywhere" xml:space="preserve">
+    <value>Выйти везде</value>
+  </data>
+  <data name="That device had already signed out." xml:space="preserve">
+    <value>На этом устройстве выход уже был выполнен.</value>
+  </data>
+  <data name="The device is signed out." xml:space="preserve">
+    <value>Выход на устройстве выполнен.</value>
+  </data>
+  <data name="Every other device is signed out." xml:space="preserve">
+    <value>Выход на всех остальных устройствах выполнен.</value>
+  </data>
+  <data name="The user is signed out everywhere." xml:space="preserve">
+    <value>Выход пользователя выполнен везде.</value>
+  </data>
+  <data name="Sign in again, then try again." xml:space="preserve">
+    <value>Войдите снова и повторите попытку.</value>
+  </data>
+  <data name="You can't sign out this user's devices. You need the right to edit users, and your own devices are signed out from your profile." xml:space="preserve">
+    <value>Вы не можете выполнить выход на устройствах этого пользователя. Нужно право изменять пользователей, а выход на своих устройствах выполняется в профиле.</value>
+  </data>
+  <data name="The devices could not be signed out. Sign in again, then try again." xml:space="preserve">
+    <value>Не удалось выполнить выход на устройствах. Войдите снова и повторите попытку.</value>
+  </data>
 </root>

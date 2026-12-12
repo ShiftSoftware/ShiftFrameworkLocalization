@@ -1989,4 +1989,64 @@
   <data name="You do not have permission to use the Reverse TypeAuth Lookup." xml:space="preserve">
     <value>ليست لديك صلاحية لاستخدام البحث العكسي في TypeAuth.</value>
   </data>
+  <data name="Signed-in devices" xml:space="preserve">
+    <value>الأجهزة المسجّل دخولها</value>
+  </data>
+  <data name="Where this account is signed in. Sign out any device you don't recognize, then change your password." xml:space="preserve">
+    <value>الأماكن التي سُجّل فيها دخول هذا الحساب. سجّل خروج أي جهاز لا تعرفه، ثم غيّر كلمة المرور.</value>
+  </data>
+  <data name="Where this user is signed in. Signing out a device makes it sign in again." xml:space="preserve">
+    <value>الأماكن التي سجّل فيها هذا المستخدم دخوله. تسجيل خروج جهاز يجعله يسجّل الدخول من جديد.</value>
+  </data>
+  <data name="No device is signed in." xml:space="preserve">
+    <value>لا يوجد جهاز مسجّل الدخول.</value>
+  </data>
+  <data name="Unknown browser" xml:space="preserve">
+    <value>متصفح غير معروف</value>
+  </data>
+  <data name="This device" xml:space="preserve">
+    <value>هذا الجهاز</value>
+  </data>
+  <data name="Signed in" xml:space="preserve">
+    <value>سُجّل الدخول</value>
+  </data>
+  <data name="Sign out" xml:space="preserve">
+    <value>تسجيل الخروج</value>
+  </data>
+  <data name="Sign out this device? It has to sign in again." xml:space="preserve">
+    <value>تسجيل خروج هذا الجهاز؟ سيتعين عليه تسجيل الدخول من جديد.</value>
+  </data>
+  <data name="Sign out every other device? Each has to sign in again. This device stays signed in." xml:space="preserve">
+    <value>تسجيل خروج كل الأجهزة الأخرى؟ سيتعين على كل منها تسجيل الدخول من جديد. يبقى هذا الجهاز مسجّل الدخول.</value>
+  </data>
+  <data name="Sign this user out everywhere? Every device has to sign in again." xml:space="preserve">
+    <value>تسجيل خروج هذا المستخدم من كل مكان؟ سيتعين على كل جهاز تسجيل الدخول من جديد.</value>
+  </data>
+  <data name="Sign out every other device" xml:space="preserve">
+    <value>تسجيل خروج كل الأجهزة الأخرى</value>
+  </data>
+  <data name="Sign out everywhere" xml:space="preserve">
+    <value>تسجيل الخروج من كل مكان</value>
+  </data>
+  <data name="That device had already signed out." xml:space="preserve">
+    <value>كان ذلك الجهاز قد سجّل خروجه مسبقًا.</value>
+  </data>
+  <data name="The device is signed out." xml:space="preserve">
+    <value>تم تسجيل خروج الجهاز.</value>
+  </data>
+  <data name="Every other device is signed out." xml:space="preserve">
+    <value>تم تسجيل خروج كل الأجهزة الأخرى.</value>
+  </data>
+  <data name="The user is signed out everywhere." xml:space="preserve">
+    <value>تم تسجيل خروج المستخدم من كل مكان.</value>
+  </data>
+  <data name="Sign in again, then try again." xml:space="preserve">
+    <value>سجّل الدخول من جديد، ثم حاول مرة أخرى.</value>
+  </data>
+  <data name="You can't sign out this user's devices. You need the right to edit users, and your own devices are signed out from your profile." xml:space="preserve">
+    <value>لا يمكنك تسجيل خروج أجهزة هذا المستخدم. تحتاج إلى صلاحية تعديل المستخدمين، أما أجهزتك أنت فيُسجَّل خروجها من ملفك الشخصي.</value>
+  </data>
+  <data name="The devices could not be signed out. Sign in again, then try again." xml:space="preserve">
+    <value>تعذّر تسجيل خروج الأجهزة. سجّل الدخول من جديد، ثم حاول مرة أخرى.</value>
+  </data>
 </root>
