@@ -884,4 +884,46 @@
   <data name="TypeToConfirmInstruction" xml:space="preserve">
     <value>Type "{0}" below to confirm</value>
   </data>
+  <data name="AttentionAutoAcknowledged" xml:space="preserve">
+    <value>Automatically acknowledged on open</value>
+  </data>
+  <data name="AttentionClearFailed" xml:space="preserve">
+    <value>Could not acknowledge. Please try again.</value>
+  </data>
+  <data name="AttentionHistory" xml:space="preserve">
+    <value>Signal history</value>
+  </data>
+  <data name="DisabledByApp" xml:space="preserve">
+    <value>not available for this record</value>
+  </data>
+  <data name="DisabledInRevision" xml:space="preserve">
+    <value>close the old version first</value>
+  </data>
+  <data name="DisabledWhileBusy" xml:space="preserve">
+    <value>please wait</value>
+  </data>
+  <data name="DisabledWhileCreating" xml:space="preserve">
+    <value>save the new record first</value>
+  </data>
+  <data name="DisabledWhileEditing" xml:space="preserve">
+    <value>save or cancel your changes first</value>
+  </data>
+  <data name="FormTaskSaveAsNew" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="LeaveWarningMessage" xml:space="preserve">
+    <value>You have unsaved changes. Do you want to leave without saving?</value>
+  </data>
+  <data name="MoreActions" xml:space="preserve">
+    <value>More actions</value>
+  </data>
+  <data name="MoreSaveOptions" xml:space="preserve">
+    <value>More ways to save</value>
+  </data>
+  <data name="SaveAsNew" xml:space="preserve">
+    <value>Save as New</value>
+  </data>
+  <data name="UnsavedChanges" xml:space="preserve">
+    <value>Unsaved changes</value>
+  </data>
 </root>
