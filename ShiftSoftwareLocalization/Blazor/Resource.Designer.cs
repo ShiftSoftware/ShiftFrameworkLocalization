@@ -1069,7 +1069,7 @@ namespace ShiftSoftwareLocalization.Blazor {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Only the {0} rows found on this page are exported..
+        ///   Looks up a localized string similar to Only the rows found on this page are exported ({0})..
         /// </summary>
         public static string ExportFoundRows {
             get {
@@ -1078,7 +1078,7 @@ namespace ShiftSoftwareLocalization.Blazor {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Only the {0} selected rows are exported..
+        ///   Looks up a localized string similar to Only the selected rows are exported ({0})..
         /// </summary>
         public static string ExportSelectedRows {
             get {

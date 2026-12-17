@@ -314,10 +314,10 @@
     <value>The action failed. Please try again.</value>
   </data>
   <data name="ExportSelectedRows" xml:space="preserve">
-    <value>Only the {0} selected rows are exported.</value>
+    <value>Only the selected rows are exported ({0}).</value>
   </data>
   <data name="ExportFoundRows" xml:space="preserve">
-    <value>Only the {0} rows found on this page are exported.</value>
+    <value>Only the rows found on this page are exported ({0}).</value>
   </data>
   <data name="Edit" xml:space="preserve">
     <value>Edit</value>
