@@ -276,48 +276,6 @@
   <data name="DropdownViewButtonText" xml:space="preserve">
     <value>Вид</value>
   </data>
-  <data name="ListTryAgainButton" xml:space="preserve">
-    <value>Повторить</value>
-  </data>
-  <data name="ListNoAccess" xml:space="preserve">
-    <value>У вас нет прав на просмотр этого списка.</value>
-  </data>
-  <data name="ListClearSelection" xml:space="preserve">
-    <value>Снять выделение</value>
-  </data>
-  <data name="ListSelectRow" xml:space="preserve">
-    <value>Выбрать строку {0}</value>
-  </data>
-  <data name="ListMoreActions" xml:space="preserve">
-    <value>Ещё</value>
-  </data>
-  <data name="ListShowingAll" xml:space="preserve">
-    <value>Удалённые элементы показаны</value>
-  </data>
-  <data name="ListShowingDeletedOnly" xml:space="preserve">
-    <value>Показаны только удалённые элементы</value>
-  </data>
-  <data name="ColumnEditorShowColumn" xml:space="preserve">
-    <value>Показать столбец {0}</value>
-  </data>
-  <data name="ColumnEditorPinColumn" xml:space="preserve">
-    <value>Закрепить столбец {0}</value>
-  </data>
-  <data name="ColumnEditorMoveUp" xml:space="preserve">
-    <value>Переместить столбец {0} вверх</value>
-  </data>
-  <data name="ColumnEditorMoveDown" xml:space="preserve">
-    <value>Переместить столбец {0} вниз</value>
-  </data>
-  <data name="ActionButtonFailed" xml:space="preserve">
-    <value>Действие не выполнено. Повторите попытку.</value>
-  </data>
-  <data name="ExportSelectedRows" xml:space="preserve">
-    <value>Экспортируются только выбранные строки ({0}).</value>
-  </data>
-  <data name="ExportFoundRows" xml:space="preserve">
-    <value>Экспортируются только строки, найденные на этой странице ({0}).</value>
-  </data>
   <data name="Edit" xml:space="preserve">
     <value>Редактировать</value>
   </data>
