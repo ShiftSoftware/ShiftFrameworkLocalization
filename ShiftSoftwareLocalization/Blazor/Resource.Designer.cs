@@ -70,6 +70,15 @@ namespace ShiftSoftwareLocalization.Blazor {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to The action failed. Please try again..
+        /// </summary>
+        public static string ActionButtonFailed {
+            get {
+                return ResourceManager.GetString("ActionButtonFailed", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Actions.
         /// </summary>
         public static string ActionsColumnHeaderText {
@@ -313,11 +322,47 @@ namespace ShiftSoftwareLocalization.Blazor {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Move column {0} down.
+        /// </summary>
+        public static string ColumnEditorMoveDown {
+            get {
+                return ResourceManager.GetString("ColumnEditorMoveDown", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Move column {0} up.
+        /// </summary>
+        public static string ColumnEditorMoveUp {
+            get {
+                return ResourceManager.GetString("ColumnEditorMoveUp", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Pin column {0}.
+        /// </summary>
+        public static string ColumnEditorPinColumn {
+            get {
+                return ResourceManager.GetString("ColumnEditorPinColumn", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Reset.
         /// </summary>
         public static string ColumnEditorResetSettingsButton {
             get {
                 return ResourceManager.GetString("ColumnEditorResetSettingsButton", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Show column {0}.
+        /// </summary>
+        public static string ColumnEditorShowColumn {
+            get {
+                return ResourceManager.GetString("ColumnEditorShowColumn", resourceCulture);
             }
         }
         
@@ -1024,6 +1069,24 @@ namespace ShiftSoftwareLocalization.Blazor {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Only the rows found on this page are exported ({0})..
+        /// </summary>
+        public static string ExportFoundRows {
+            get {
+                return ResourceManager.GetString("ExportFoundRows", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Only the selected rows are exported ({0})..
+        /// </summary>
+        public static string ExportSelectedRows {
+            get {
+                return ResourceManager.GetString("ExportSelectedRows", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to ExtraLarge.
         /// </summary>
         public static string ExtraLarge {
@@ -1429,6 +1492,15 @@ namespace ShiftSoftwareLocalization.Blazor {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Clear selection.
+        /// </summary>
+        public static string ListClearSelection {
+            get {
+                return ResourceManager.GetString("ListClearSelection", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to List.
         /// </summary>
         public static string ListDefaultTitle {
@@ -1524,6 +1596,60 @@ namespace ShiftSoftwareLocalization.Blazor {
         public static string ListFindUseFilterPanel {
             get {
                 return ResourceManager.GetString("ListFindUseFilterPanel", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to More.
+        /// </summary>
+        public static string ListMoreActions {
+            get {
+                return ResourceManager.GetString("ListMoreActions", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to You don&apos;t have permission to see this list..
+        /// </summary>
+        public static string ListNoAccess {
+            get {
+                return ResourceManager.GetString("ListNoAccess", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Select row {0}.
+        /// </summary>
+        public static string ListSelectRow {
+            get {
+                return ResourceManager.GetString("ListSelectRow", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Deleted items are shown.
+        /// </summary>
+        public static string ListShowingAll {
+            get {
+                return ResourceManager.GetString("ListShowingAll", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Only deleted items are shown.
+        /// </summary>
+        public static string ListShowingDeletedOnly {
+            get {
+                return ResourceManager.GetString("ListShowingDeletedOnly", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Try again.
+        /// </summary>
+        public static string ListTryAgainButton {
+            get {
+                return ResourceManager.GetString("ListTryAgainButton", resourceCulture);
             }
         }
         
