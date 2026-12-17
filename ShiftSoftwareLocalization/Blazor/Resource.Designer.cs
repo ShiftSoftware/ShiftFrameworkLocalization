@@ -160,6 +160,33 @@ namespace ShiftSoftwareLocalization.Blazor {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Automatically acknowledged on open.
+        /// </summary>
+        public static string AttentionAutoAcknowledged {
+            get {
+                return ResourceManager.GetString("AttentionAutoAcknowledged", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Could not acknowledge. Please try again.
+        /// </summary>
+        public static string AttentionClearFailed {
+            get {
+                return ResourceManager.GetString("AttentionClearFailed", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Signal history.
+        /// </summary>
+        public static string AttentionHistory {
+            get {
+                return ResourceManager.GetString("AttentionHistory", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Attention updated.
         /// </summary>
         public static string AttentionRealtimeToast {
@@ -916,6 +943,51 @@ namespace ShiftSoftwareLocalization.Blazor {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to not available for this record.
+        /// </summary>
+        public static string DisabledByApp {
+            get {
+                return ResourceManager.GetString("DisabledByApp", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to close the old version first.
+        /// </summary>
+        public static string DisabledInRevision {
+            get {
+                return ResourceManager.GetString("DisabledInRevision", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to please wait.
+        /// </summary>
+        public static string DisabledWhileBusy {
+            get {
+                return ResourceManager.GetString("DisabledWhileBusy", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to save the new record first.
+        /// </summary>
+        public static string DisabledWhileCreating {
+            get {
+                return ResourceManager.GetString("DisabledWhileCreating", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to save or cancel your changes first.
+        /// </summary>
+        public static string DisabledWhileEditing {
+            get {
+                return ResourceManager.GetString("DisabledWhileEditing", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Download.
         /// </summary>
         public static string Download {
@@ -1267,6 +1339,15 @@ namespace ShiftSoftwareLocalization.Blazor {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Save.
+        /// </summary>
+        public static string FormTaskSaveAsNew {
+            get {
+                return ResourceManager.GetString("FormTaskSaveAsNew", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Gallery.
         /// </summary>
         public static string GalleryDefaultTitle {
@@ -1425,6 +1506,15 @@ namespace ShiftSoftwareLocalization.Blazor {
         public static string Large {
             get {
                 return ResourceManager.GetString("Large", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to You have unsaved changes. Do you want to leave without saving?.
+        /// </summary>
+        public static string LeaveWarningMessage {
+            get {
+                return ResourceManager.GetString("LeaveWarningMessage", resourceCulture);
             }
         }
         
@@ -1623,6 +1713,24 @@ namespace ShiftSoftwareLocalization.Blazor {
         public static string ModalSize {
             get {
                 return ResourceManager.GetString("ModalSize", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to More actions.
+        /// </summary>
+        public static string MoreActions {
+            get {
+                return ResourceManager.GetString("MoreActions", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to More ways to save.
+        /// </summary>
+        public static string MoreSaveOptions {
+            get {
+                return ResourceManager.GetString("MoreSaveOptions", resourceCulture);
             }
         }
         
@@ -1996,6 +2104,15 @@ namespace ShiftSoftwareLocalization.Blazor {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Save as New.
+        /// </summary>
+        public static string SaveAsNew {
+            get {
+                return ResourceManager.GetString("SaveAsNew", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Saved By.
         /// </summary>
         public static string SavedByColumnTitle {
@@ -2226,6 +2343,15 @@ namespace ShiftSoftwareLocalization.Blazor {
         public static string Unknown_View {
             get {
                 return ResourceManager.GetString("Unknown View", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Unsaved changes.
+        /// </summary>
+        public static string UnsavedChanges {
+            get {
+                return ResourceManager.GetString("UnsavedChanges", resourceCulture);
             }
         }
         
