@@ -823,46 +823,4 @@
   <data name="TypeToConfirmInstruction" xml:space="preserve">
     <value>اكتب "{0}" أدناه للتأكيد</value>
   </data>
-  <data name="AttentionAutoAcknowledged" xml:space="preserve">
-    <value>تم الإقرار تلقائياً عند الفتح</value>
-  </data>
-  <data name="AttentionClearFailed" xml:space="preserve">
-    <value>تعذّر الإقرار. يرجى المحاولة مرة أخرى.</value>
-  </data>
-  <data name="AttentionHistory" xml:space="preserve">
-    <value>سجل التنبيهات</value>
-  </data>
-  <data name="DisabledByApp" xml:space="preserve">
-    <value>غير متاح لهذا السجل</value>
-  </data>
-  <data name="DisabledInRevision" xml:space="preserve">
-    <value>أغلق النسخة القديمة أولاً</value>
-  </data>
-  <data name="DisabledWhileBusy" xml:space="preserve">
-    <value>يرجى الانتظار</value>
-  </data>
-  <data name="DisabledWhileCreating" xml:space="preserve">
-    <value>احفظ السجل الجديد أولاً</value>
-  </data>
-  <data name="DisabledWhileEditing" xml:space="preserve">
-    <value>احفظ تغييراتك أو ألغِها أولاً</value>
-  </data>
-  <data name="FormTaskSaveAsNew" xml:space="preserve">
-    <value>حفظ</value>
-  </data>
-  <data name="LeaveWarningMessage" xml:space="preserve">
-    <value>لديك تغييرات غير محفوظة. هل تريد المغادرة بدون حفظ؟</value>
-  </data>
-  <data name="MoreActions" xml:space="preserve">
-    <value>إجراءات أخرى</value>
-  </data>
-  <data name="MoreSaveOptions" xml:space="preserve">
-    <value>طرق أخرى للحفظ</value>
-  </data>
-  <data name="SaveAsNew" xml:space="preserve">
-    <value>حفظ كسجل جديد</value>
-  </data>
-  <data name="UnsavedChanges" xml:space="preserve">
-    <value>تغييرات غير محفوظة</value>
-  </data>
 </root>
