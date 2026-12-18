@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="The request is missing a value." xml:space="preserve">
+    <value>داواکارییەکە بەهایەکی تێدا نییە.</value>
+  </data>
+  <data name="The sign-in name or the password is wrong." xml:space="preserve">
+    <value>ناوی چوونەژوورەوە یان وشەی نهێنی هەڵەیە.</value>
+  </data>
+  <data name="This account cannot sign in." xml:space="preserve">
+    <value>ئەم هەژمارە ناتوانێت بچێتە ژوورەوە.</value>
+  </data>
+  <data name="Too many attempts. Try again later." xml:space="preserve">
+    <value>هەوڵدان زۆر بوو. دواتر دووبارە هەوڵ بدەرەوە.</value>
+  </data>
+  <data name="The account changed meanwhile. Try again." xml:space="preserve">
+    <value>هەژمارەکە لەم ماوەیەدا گۆڕا. دووبارە هەوڵ بدەرەوە.</value>
+  </data>
+  <data name="The password is too short." xml:space="preserve">
+    <value>وشەی نهێنی زۆر کورتە.</value>
+  </data>
+  <data name="The password is too long." xml:space="preserve">
+    <value>وشەی نهێنی زۆر درێژە.</value>
+  </data>
+  <data name="The password has characters that are not allowed." xml:space="preserve">
+    <value>وشەی نهێنی پیتی ڕێگەپێنەدراوی تێدایە.</value>
+  </data>
+  <data name="The password is too easy to guess." xml:space="preserve">
+    <value>وشەی نهێنی زۆر ئاسان مەزەندە دەکرێت.</value>
+  </data>
+  <data name="The new password is the current one." xml:space="preserve">
+    <value>وشەی نهێنیی نوێ هەمان وشەی نهێنیی ئێستایە.</value>
+  </data>
+  <data name="The code is wrong." xml:space="preserve">
+    <value>کۆدەکە هەڵەیە.</value>
+  </data>
+  <data name="No code is waiting. Ask for a new one." xml:space="preserve">
+    <value>هیچ کۆدێک چاوەڕوان نییە. داوای کۆدێکی نوێ بکە.</value>
+  </data>
+  <data name="The code has expired. Ask for a new one." xml:space="preserve">
+    <value>ماوەی کۆدەکە بەسەرچووە. داوای کۆدێکی نوێ بکە.</value>
+  </data>
+  <data name="Too many wrong codes. Ask for a new one." xml:space="preserve">
+    <value>کۆدی هەڵە زۆر بوو. داوای کۆدێکی نوێ بکە.</value>
+  </data>
+  <data name="A code was sent a moment ago. Wait before asking for another." xml:space="preserve">
+    <value>کۆدێک چەند ساتێک لەمەوبەر نێردرا. پێش داواکردنی کۆدێکی تر چاوەڕێ بکە.</value>
+  </data>
+  <data name="Too many codes were sent. Try again later." xml:space="preserve">
+    <value>کۆدی زۆر نێردران. دواتر دووبارە هەوڵ بدەرەوە.</value>
+  </data>
+  <data name="The code could not be sent. Try again." xml:space="preserve">
+    <value>نەتوانرا کۆدەکە بنێردرێت. دووبارە هەوڵ بدەرەوە.</value>
+  </data>
+  <data name="Sign in again." xml:space="preserve">
+    <value>دووبارە بچۆ ژوورەوە.</value>
+  </data>
+  <data name="The session has ended. Sign in again." xml:space="preserve">
+    <value>دانیشتنەکە کۆتایی هات. دووبارە بچۆ ژوورەوە.</value>
+  </data>
+  <data name="The session cannot be renewed now." xml:space="preserve">
+    <value>ئێستا ناتوانرێت دانیشتنەکە نوێ بکرێتەوە.</value>
+  </data>
+  <data name="The phone number or the email address is not valid." xml:space="preserve">
+    <value>ژمارەی تەلەفۆن یان ناونیشانی ئیمەیڵ دروست نییە.</value>
+  </data>
+  <data name="Another account has this phone number or email address." xml:space="preserve">
+    <value>هەژمارێکی تر ئەم ژمارەی تەلەفۆن یان ناونیشانی ئیمەیڵەی هەیە.</value>
+  </data>
+  <data name="The service is not available now. Try again later." xml:space="preserve">
+    <value>ئێستا خزمەتگوزارییەکە بەردەست نییە. دواتر دووبارە هەوڵ بدەرەوە.</value>
+  </data>
+  <data name="This took too long, or the account changed meanwhile. Start again." xml:space="preserve">
+    <value>ئەمە زۆری خایاند، یان هەژمارەکە لەم ماوەیەدا گۆڕا. لە سەرەتاوە دەست پێ بکەرەوە.</value>
+  </data>
+  <data name="The password is wrong." xml:space="preserve">
+    <value>وشەی نهێنی هەڵەیە.</value>
+  </data>
+  <data name="It was not found." xml:space="preserve">
+    <value>نەدۆزرایەوە.</value>
+  </data>
+  <data name="The sign-in was not accepted. Try again." xml:space="preserve">
+    <value>چوونەژوورەوەکە وەرنەگیرا. دووبارە هەوڵ بدەرەوە.</value>
+  </data>
+  <data name="Model Validation Error" xml:space="preserve">
+    <value>هەڵە لە پشکنینی زانیارییەکان</value>
+  </data>
+  <data name="{0} is required." xml:space="preserve">
+    <value>{0} پێویستە.</value>
+  </data>
+  <data name="{0} can be at most {1} characters long." xml:space="preserve">
+    <value>{0} دەبێت لە {1} پیت زیاتر نەبێت.</value>
+  </data>
+  <data name="{0} must be at least {1} characters long." xml:space="preserve">
+    <value>{0} دەبێت لانیکەم {1} پیت بێت.</value>
+  </data>
+  <data name="{0} must be between {1} and {2} characters long." xml:space="preserve">
+    <value>درێژیی {0} دەبێت لە نێوان {1} و {2} پیتدا بێت.</value>
+  </data>
+  <data name="{0} is not a valid email address." xml:space="preserve">
+    <value>{0} ناونیشانێکی ئیمەیڵی دروست نییە.</value>
+  </data>
+  <data name="{0} is not a valid phone number." xml:space="preserve">
+    <value>{0} ژمارە تەلەفۆنێکی دروست نییە.</value>
+  </data>
+  <data name="{0} must be between {1} and {2}." xml:space="preserve">
+    <value>{0} دەبێت لە نێوان {1} و {2}دا بێت.</value>
+  </data>
+  <data name="Code" xml:space="preserve">
+    <value>کۆد</value>
+  </data>
+  <data name="CurrentPassword" xml:space="preserve">
+    <value>وشەی نهێنیی ئێستا</value>
+  </data>
+  <data name="DeviceID" xml:space="preserve">
+    <value>ناسنامەی ئامێر</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>ئیمەیڵ</value>
+  </data>
+  <data name="ID" xml:space="preserve">
+    <value>ناسنامە</value>
+  </data>
+  <data name="IdToken" xml:space="preserve">
+    <value>تۆکنی ناسنامە</value>
+  </data>
+  <data name="Identifier" xml:space="preserve">
+    <value>تەلەفۆن یان ئیمەیڵ</value>
+  </data>
+  <data name="NewPassword" xml:space="preserve">
+    <value>وشەی نهێنیی نوێ</value>
+  </data>
+  <data name="Nonce" xml:space="preserve">
+    <value>بەهای یەکجاری</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>وشەی نهێنی</value>
+  </data>
+  <data name="Pending" xml:space="preserve">
+    <value>چوونەژوورەوەی چاوەڕوانکراو</value>
+  </data>
+  <data name="Phone" xml:space="preserve">
+    <value>تەلەفۆن</value>
+  </data>
+  <data name="Purpose" xml:space="preserve">
+    <value>مەبەست</value>
+  </data>
+  <data name="RefreshToken" xml:space="preserve">
+    <value>تۆکنی نوێکردنەوە</value>
+  </data>
+</root>
