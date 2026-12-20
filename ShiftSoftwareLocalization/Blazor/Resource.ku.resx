@@ -139,7 +139,7 @@
     <value />
   </data>
   <data name="Refresh" xml:space="preserve">
-    <value />
+    <value>نوێکردنەوە</value>
   </data>
   <data name="Download" xml:space="preserve">
     <value />
@@ -258,5 +258,47 @@
   </data>
   <data name="TypeToConfirmInstruction" xml:space="preserve">
     <value>بۆ پشتڕاستکردنەوە لە خوارەوە "{0}" بنووسە</value>
+  </data>
+  <data name="ListTryAgainButton" xml:space="preserve">
+    <value>دووبارە هەوڵبدەوە</value>
+  </data>
+  <data name="ListNoAccess" xml:space="preserve">
+    <value>ڕێگەت پێنەدراوە ئەم لیستە ببینیت.</value>
+  </data>
+  <data name="ListClearSelection" xml:space="preserve">
+    <value>پاککردنەوەی هەڵبژاردن</value>
+  </data>
+  <data name="ListSelectRow" xml:space="preserve">
+    <value>هەڵبژاردنی ڕیزی {0}</value>
+  </data>
+  <data name="ListMoreActions" xml:space="preserve">
+    <value>زیاتر</value>
+  </data>
+  <data name="ListShowingAll" xml:space="preserve">
+    <value>بابەتە سڕاوەکان پیشان دەدرێن</value>
+  </data>
+  <data name="ListShowingDeletedOnly" xml:space="preserve">
+    <value>تەنها بابەتە سڕاوەکان پیشان دەدرێن</value>
+  </data>
+  <data name="ColumnEditorShowColumn" xml:space="preserve">
+    <value>پیشاندانی ستوونی {0}</value>
+  </data>
+  <data name="ColumnEditorPinColumn" xml:space="preserve">
+    <value>چەسپاندنی ستوونی {0}</value>
+  </data>
+  <data name="ColumnEditorMoveUp" xml:space="preserve">
+    <value>بردنە سەرەوەی ستوونی {0}</value>
+  </data>
+  <data name="ColumnEditorMoveDown" xml:space="preserve">
+    <value>بردنە خوارەوەی ستوونی {0}</value>
+  </data>
+  <data name="ActionButtonFailed" xml:space="preserve">
+    <value>کردارەکە سەرکەوتوو نەبوو. تکایە دووبارە هەوڵبدەوە.</value>
+  </data>
+  <data name="ExportSelectedRows" xml:space="preserve">
+    <value>تەنها {0} ڕیزی هەڵبژێردراو هەناردە دەکرێن.</value>
+  </data>
+  <data name="ExportFoundRows" xml:space="preserve">
+    <value>تەنها {0} ڕیزی دۆزراوەی ئەم لاپەڕەیە هەناردە دەکرێن.</value>
   </data>
 </root>
