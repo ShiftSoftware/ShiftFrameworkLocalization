@@ -259,4 +259,46 @@
   <data name="TypeToConfirmInstruction" xml:space="preserve">
     <value>بۆ پشتڕاستکردنەوە لە خوارەوە "{0}" بنووسە</value>
   </data>
+  <data name="AttentionAutoAcknowledged" xml:space="preserve">
+    <value>لە کاتی کردنەوەدا خۆکارانە پەسەند کرا</value>
+  </data>
+  <data name="AttentionClearFailed" xml:space="preserve">
+    <value>نەتوانرا پەسەند بکرێت. تکایە دووبارە هەوڵ بدەرەوە.</value>
+  </data>
+  <data name="AttentionHistory" xml:space="preserve">
+    <value>مێژووی ئاگادارکردنەوەکان</value>
+  </data>
+  <data name="DisabledByApp" xml:space="preserve">
+    <value>بۆ ئەم تۆمارە بەردەست نییە</value>
+  </data>
+  <data name="DisabledInRevision" xml:space="preserve">
+    <value>سەرەتا وەشانە کۆنەکە دابخە</value>
+  </data>
+  <data name="DisabledWhileBusy" xml:space="preserve">
+    <value>تکایە چاوەڕێ بکە</value>
+  </data>
+  <data name="DisabledWhileCreating" xml:space="preserve">
+    <value>سەرەتا تۆمارە نوێیەکە پاشەکەوت بکە</value>
+  </data>
+  <data name="DisabledWhileEditing" xml:space="preserve">
+    <value>سەرەتا گۆڕانکارییەکانت پاشەکەوت بکە یان هەڵیانبوەشێنەوە</value>
+  </data>
+  <data name="FormTaskSaveAsNew" xml:space="preserve">
+    <value>پاشەکەوتکردن</value>
+  </data>
+  <data name="LeaveWarningMessage" xml:space="preserve">
+    <value>گۆڕانکاریی پاشەکەوتنەکراوت هەیە. دەتەوێت بەبێ پاشەکەوتکردن بڕۆیت؟</value>
+  </data>
+  <data name="MoreActions" xml:space="preserve">
+    <value>کرداری زیاتر</value>
+  </data>
+  <data name="MoreSaveOptions" xml:space="preserve">
+    <value>ڕێگەی تری پاشەکەوتکردن</value>
+  </data>
+  <data name="SaveAsNew" xml:space="preserve">
+    <value>پاشەکەوتکردن وەک نوێ</value>
+  </data>
+  <data name="UnsavedChanges" xml:space="preserve">
+    <value>گۆڕانکاریی پاشەکەوتنەکراو</value>
+  </data>
 </root>
