@@ -276,6 +276,48 @@
   <data name="DropdownViewButtonText" xml:space="preserve">
     <value>عرض</value>
   </data>
+  <data name="ListTryAgainButton" xml:space="preserve">
+    <value>حاول مرة أخرى</value>
+  </data>
+  <data name="ListNoAccess" xml:space="preserve">
+    <value>ليس لديك إذن لعرض هذه القائمة.</value>
+  </data>
+  <data name="ListClearSelection" xml:space="preserve">
+    <value>مسح التحديد</value>
+  </data>
+  <data name="ListSelectRow" xml:space="preserve">
+    <value>اختر الصف {0}</value>
+  </data>
+  <data name="ListMoreActions" xml:space="preserve">
+    <value>المزيد</value>
+  </data>
+  <data name="ListShowingAll" xml:space="preserve">
+    <value>العناصر المحذوفة معروضة</value>
+  </data>
+  <data name="ListShowingDeletedOnly" xml:space="preserve">
+    <value>تُعرض العناصر المحذوفة فقط</value>
+  </data>
+  <data name="ColumnEditorShowColumn" xml:space="preserve">
+    <value>إظهار العمود {0}</value>
+  </data>
+  <data name="ColumnEditorPinColumn" xml:space="preserve">
+    <value>تثبيت العمود {0}</value>
+  </data>
+  <data name="ColumnEditorMoveUp" xml:space="preserve">
+    <value>نقل العمود {0} إلى الأعلى</value>
+  </data>
+  <data name="ColumnEditorMoveDown" xml:space="preserve">
+    <value>نقل العمود {0} إلى الأسفل</value>
+  </data>
+  <data name="ActionButtonFailed" xml:space="preserve">
+    <value>فشل الإجراء. يرجى المحاولة مرة أخرى.</value>
+  </data>
+  <data name="ExportSelectedRows" xml:space="preserve">
+    <value>يتم تصدير الصفوف المحددة فقط ({0}).</value>
+  </data>
+  <data name="ExportFoundRows" xml:space="preserve">
+    <value>يتم تصدير الصفوف التي عُثر عليها في هذه الصفحة فقط ({0}).</value>
+  </data>
   <data name="Edit" xml:space="preserve">
     <value>التعديل</value>
   </data>
@@ -652,7 +694,7 @@
     <value />
   </data>
   <data name="Refresh" xml:space="preserve">
-    <value />
+    <value>تحديث</value>
   </data>
   <data name="Download" xml:space="preserve">
     <value />
