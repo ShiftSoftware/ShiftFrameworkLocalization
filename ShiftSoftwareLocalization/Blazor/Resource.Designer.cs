@@ -185,7 +185,16 @@ namespace ShiftSoftwareLocalization.Blazor {
                 return ResourceManager.GetString("BrandColumnTitle", resourceCulture);
             }
         }
-        
+
+        /// <summary>
+        ///   Looks up a localized string similar to {0} items are selected. One action can take at most {1}..
+        /// </summary>
+        public static string BulkActionLimitWarning {
+            get {
+                return ResourceManager.GetString("BulkActionLimitWarning", resourceCulture);
+            }
+        }
+
         /// <summary>
         ///   Looks up a localized string similar to Cancel.
         /// </summary>
