@@ -169,6 +169,42 @@ namespace ShiftSoftwareLocalization.Blazor {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Clear.
+        /// </summary>
+        public static string AutocompleteClear {
+            get {
+                return ResourceManager.GetString("AutocompleteClear", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Could not load the list..
+        /// </summary>
+        public static string AutocompleteLoadError {
+            get {
+                return ResourceManager.GetString("AutocompleteLoadError", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} results.
+        /// </summary>
+        public static string AutocompleteResultCount {
+            get {
+                return ResourceManager.GetString("AutocompleteResultCount", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Retry.
+        /// </summary>
+        public static string AutocompleteRetry {
+            get {
+                return ResourceManager.GetString("AutocompleteRetry", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Brand.
         /// </summary>
         public static string BrandAutocompleteLabel {
