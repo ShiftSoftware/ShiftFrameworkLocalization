@@ -222,8 +222,17 @@
   <data name="{0} must be between {1} and {2}." xml:space="preserve">
     <value>يجب أن يكون {0} بين {1} و{2}.</value>
   </data>
+  <data name="{0} is not valid." xml:space="preserve">
+    <value>{0} غير صالح.</value>
+  </data>
   <data name="Code" xml:space="preserve">
     <value>الرمز</value>
+  </data>
+  <data name="CodeChallenge" xml:space="preserve">
+    <value>قيمة التحدي</value>
+  </data>
+  <data name="CodeVerifier" xml:space="preserve">
+    <value>قيمة التحقق</value>
   </data>
   <data name="CurrentPassword" xml:space="preserve">
     <value>كلمة المرور الحالية</value>
@@ -234,14 +243,8 @@
   <data name="Email" xml:space="preserve">
     <value>البريد الإلكتروني</value>
   </data>
-  <data name="ID" xml:space="preserve">
-    <value>المعرّف</value>
-  </data>
   <data name="IdToken" xml:space="preserve">
     <value>رمز الهوية</value>
-  </data>
-  <data name="Identifier" xml:space="preserve">
-    <value>الهاتف أو البريد الإلكتروني</value>
   </data>
   <data name="NewPassword" xml:space="preserve">
     <value>كلمة المرور الجديدة</value>
@@ -252,9 +255,6 @@
   <data name="Password" xml:space="preserve">
     <value>كلمة المرور</value>
   </data>
-  <data name="Pending" xml:space="preserve">
-    <value>تسجيل الدخول المعلّق</value>
-  </data>
   <data name="Phone" xml:space="preserve">
     <value>الهاتف</value>
   </data>
@@ -263,5 +263,11 @@
   </data>
   <data name="RefreshToken" xml:space="preserve">
     <value>رمز التحديث</value>
+  </data>
+  <data name="SessionID" xml:space="preserve">
+    <value>معرّف الجلسة</value>
+  </data>
+  <data name="Username" xml:space="preserve">
+    <value>اسم المستخدم</value>
   </data>
 </root>

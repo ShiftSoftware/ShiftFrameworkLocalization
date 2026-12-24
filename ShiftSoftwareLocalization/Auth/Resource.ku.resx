@@ -222,8 +222,17 @@
   <data name="{0} must be between {1} and {2}." xml:space="preserve">
     <value>{0} دەبێت لە نێوان {1} و {2}دا بێت.</value>
   </data>
+  <data name="{0} is not valid." xml:space="preserve">
+    <value>{0} دروست نییە.</value>
+  </data>
   <data name="Code" xml:space="preserve">
     <value>کۆد</value>
+  </data>
+  <data name="CodeChallenge" xml:space="preserve">
+    <value>بەهای بەرەنگاری</value>
+  </data>
+  <data name="CodeVerifier" xml:space="preserve">
+    <value>بەهای پشتڕاستکردنەوە</value>
   </data>
   <data name="CurrentPassword" xml:space="preserve">
     <value>وشەی نهێنیی ئێستا</value>
@@ -234,14 +243,8 @@
   <data name="Email" xml:space="preserve">
     <value>ئیمەیڵ</value>
   </data>
-  <data name="ID" xml:space="preserve">
-    <value>ناسنامە</value>
-  </data>
   <data name="IdToken" xml:space="preserve">
     <value>تۆکنی ناسنامە</value>
-  </data>
-  <data name="Identifier" xml:space="preserve">
-    <value>تەلەفۆن یان ئیمەیڵ</value>
   </data>
   <data name="NewPassword" xml:space="preserve">
     <value>وشەی نهێنیی نوێ</value>
@@ -252,9 +255,6 @@
   <data name="Password" xml:space="preserve">
     <value>وشەی نهێنی</value>
   </data>
-  <data name="Pending" xml:space="preserve">
-    <value>چوونەژوورەوەی چاوەڕوانکراو</value>
-  </data>
   <data name="Phone" xml:space="preserve">
     <value>تەلەفۆن</value>
   </data>
@@ -263,5 +263,11 @@
   </data>
   <data name="RefreshToken" xml:space="preserve">
     <value>تۆکنی نوێکردنەوە</value>
+  </data>
+  <data name="SessionID" xml:space="preserve">
+    <value>ناسنامەی دانیشتن</value>
+  </data>
+  <data name="Username" xml:space="preserve">
+    <value>ناوی بەکارهێنەر</value>
   </data>
 </root>

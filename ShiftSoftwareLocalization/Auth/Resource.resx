@@ -222,8 +222,17 @@
   <data name="{0} must be between {1} and {2}." xml:space="preserve">
     <value>{0} must be between {1} and {2}.</value>
   </data>
+  <data name="{0} is not valid." xml:space="preserve">
+    <value>{0} is not valid.</value>
+  </data>
   <data name="Code" xml:space="preserve">
     <value>Code</value>
+  </data>
+  <data name="CodeChallenge" xml:space="preserve">
+    <value>Code challenge</value>
+  </data>
+  <data name="CodeVerifier" xml:space="preserve">
+    <value>Code verifier</value>
   </data>
   <data name="CurrentPassword" xml:space="preserve">
     <value>Current password</value>
@@ -234,14 +243,8 @@
   <data name="Email" xml:space="preserve">
     <value>Email</value>
   </data>
-  <data name="ID" xml:space="preserve">
-    <value>ID</value>
-  </data>
   <data name="IdToken" xml:space="preserve">
     <value>ID token</value>
-  </data>
-  <data name="Identifier" xml:space="preserve">
-    <value>Phone or email</value>
   </data>
   <data name="NewPassword" xml:space="preserve">
     <value>New password</value>
@@ -252,9 +255,6 @@
   <data name="Password" xml:space="preserve">
     <value>Password</value>
   </data>
-  <data name="Pending" xml:space="preserve">
-    <value>Pending sign-in</value>
-  </data>
   <data name="Phone" xml:space="preserve">
     <value>Phone</value>
   </data>
@@ -263,5 +263,11 @@
   </data>
   <data name="RefreshToken" xml:space="preserve">
     <value>Refresh token</value>
+  </data>
+  <data name="SessionID" xml:space="preserve">
+    <value>Session ID</value>
+  </data>
+  <data name="Username" xml:space="preserve">
+    <value>Username</value>
   </data>
 </root>
