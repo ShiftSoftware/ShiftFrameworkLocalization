@@ -270,4 +270,37 @@
   <data name="Username" xml:space="preserve">
     <value>ناوی بەکارهێنەر</value>
   </data>
+  <data name="This kind of device cannot be signed in here." xml:space="preserve">
+    <value>ئەم جۆرە ئامێرە ناتوانرێت لێرە بچێتە ژوورەوە.</value>
+  </data>
+  <data name="This code does not work. Check the code on the device." xml:space="preserve">
+    <value>ئەم کۆدە کار ناکات. کۆدی سەر ئامێرەکە بپشکنە.</value>
+  </data>
+  <data name="The code has expired. Use the new one on the device." xml:space="preserve">
+    <value>ماوەی کۆدەکە بەسەرچووە. کۆدە نوێیەکەی سەر ئامێرەکە بەکاربهێنە.</value>
+  </data>
+  <data name="This code was approved or denied already." xml:space="preserve">
+    <value>ئەم کۆدە پێشتر پەسەند یان ڕەت کراوەتەوە.</value>
+  </data>
+  <data name="The code is waiting for approval." xml:space="preserve">
+    <value>کۆدەکە چاوەڕێی پەسەندکردنە.</value>
+  </data>
+  <data name="The device asks too often." xml:space="preserve">
+    <value>ئامێرەکە زۆر زوو زوو داوا دەکات.</value>
+  </data>
+  <data name="The code was denied." xml:space="preserve">
+    <value>کۆدەکە ڕەت کرایەوە.</value>
+  </data>
+  <data name="This account cannot be signed in on a device." xml:space="preserve">
+    <value>ئەم هەژمارە ناتوانرێت لەسەر ئامێرێک بچێتە ژوورەوە.</value>
+  </data>
+  <data name="ClientId" xml:space="preserve">
+    <value>جۆری ئامێر</value>
+  </data>
+  <data name="DeviceCode" xml:space="preserve">
+    <value>کۆدی ئامێر</value>
+  </data>
+  <data name="UserCode" xml:space="preserve">
+    <value>کۆدی سەر ئامێرەکە</value>
+  </data>
 </root>

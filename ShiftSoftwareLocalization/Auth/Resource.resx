@@ -270,4 +270,37 @@
   <data name="Username" xml:space="preserve">
     <value>Username</value>
   </data>
+  <data name="This kind of device cannot be signed in here." xml:space="preserve">
+    <value>This kind of device cannot be signed in here.</value>
+  </data>
+  <data name="This code does not work. Check the code on the device." xml:space="preserve">
+    <value>This code does not work. Check the code on the device.</value>
+  </data>
+  <data name="The code has expired. Use the new one on the device." xml:space="preserve">
+    <value>The code has expired. Use the new one on the device.</value>
+  </data>
+  <data name="This code was approved or denied already." xml:space="preserve">
+    <value>This code was approved or denied already.</value>
+  </data>
+  <data name="The code is waiting for approval." xml:space="preserve">
+    <value>The code is waiting for approval.</value>
+  </data>
+  <data name="The device asks too often." xml:space="preserve">
+    <value>The device asks too often.</value>
+  </data>
+  <data name="The code was denied." xml:space="preserve">
+    <value>The code was denied.</value>
+  </data>
+  <data name="This account cannot be signed in on a device." xml:space="preserve">
+    <value>This account cannot be signed in on a device.</value>
+  </data>
+  <data name="ClientId" xml:space="preserve">
+    <value>Kind of device</value>
+  </data>
+  <data name="DeviceCode" xml:space="preserve">
+    <value>Device code</value>
+  </data>
+  <data name="UserCode" xml:space="preserve">
+    <value>Code on the device</value>
+  </data>
 </root>
