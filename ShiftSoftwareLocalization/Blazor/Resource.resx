@@ -884,4 +884,16 @@
   <data name="TypeToConfirmInstruction" xml:space="preserve">
     <value>Type "{0}" below to confirm</value>
   </data>
+  <data name="AutocompleteClear" xml:space="preserve">
+    <value>Clear</value>
+  </data>
+  <data name="AutocompleteLoadError" xml:space="preserve">
+    <value>Could not load the list.</value>
+  </data>
+  <data name="AutocompleteResultCount" xml:space="preserve">
+    <value>{0} results</value>
+  </data>
+  <data name="AutocompleteRetry" xml:space="preserve">
+    <value>Retry</value>
+  </data>
 </root>
