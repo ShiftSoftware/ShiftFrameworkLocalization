@@ -884,4 +884,10 @@
   <data name="TypeToConfirmInstruction" xml:space="preserve">
     <value>Type "{0}" below to confirm</value>
   </data>
+  <data name="SignedInPressAgain" xml:space="preserve">
+    <value>You are signed in. Press "{0}" again.</value>
+  </data>
+  <data name="SignedInSaveAgain" xml:space="preserve">
+    <value>You are signed in. Save again.</value>
+  </data>
 </root>

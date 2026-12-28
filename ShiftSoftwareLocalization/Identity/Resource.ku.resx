@@ -2031,4 +2031,19 @@
   <data name="The devices could not be signed out. Sign in again, then try again." xml:space="preserve">
     <value>نەتوانرا ئامێرەکان بهێنرێنە دەرەوە. دووبارە بچۆرەوە ژوورەوە، پاشان دووبارە هەوڵ بدەرەوە.</value>
   </data>
+  <data name="Your session ended" xml:space="preserve">
+    <value>دانیشتنەکەت کۆتایی هات</value>
+  </data>
+  <data name="Sign in" xml:space="preserve">
+    <value>چوونەژوورەوە</value>
+  </data>
+  <data name="Sign in to continue. Everything on this page stays as it is." xml:space="preserve">
+    <value>بۆ بەردەوامبوون بچۆرە ژوورەوە. هەموو شتێک لەم پەڕەیەدا وەک خۆی دەمێنێتەوە.</value>
+  </data>
+  <data name="Your browser blocked the sign-in window. Allow pop-ups for this site, then try again." xml:space="preserve">
+    <value>وێبگەڕەکەت پەنجەرەی چوونەژوورەوەی بلۆک کرد. بۆ ئەم ماڵپەڕە ڕێگە بە پەنجەرەی پۆپ-ئەپ بدە، پاشان دووبارە هەوڵ بدەرەوە.</value>
+  </data>
+  <data name="This sign-in window is no longer needed. You can close it." xml:space="preserve">
+    <value>ئەم پەنجەرەیەی چوونەژوورەوە چیتر پێویست نییە. دەتوانیت دایبخەیت.</value>
+  </data>
 </root>

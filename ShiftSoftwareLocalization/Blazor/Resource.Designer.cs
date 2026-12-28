@@ -2113,6 +2113,24 @@ namespace ShiftSoftwareLocalization.Blazor {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to You are signed in. Press &quot;{0}&quot; again..
+        /// </summary>
+        public static string SignedInPressAgain {
+            get {
+                return ResourceManager.GetString("SignedInPressAgain", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to You are signed in. Save again..
+        /// </summary>
+        public static string SignedInSaveAgain {
+            get {
+                return ResourceManager.GetString("SignedInSaveAgain", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Size.
         /// </summary>
         public static string Size {

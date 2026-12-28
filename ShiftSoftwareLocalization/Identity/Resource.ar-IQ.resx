@@ -2049,4 +2049,19 @@
   <data name="The devices could not be signed out. Sign in again, then try again." xml:space="preserve">
     <value>تعذّر تسجيل خروج الأجهزة. سجّل الدخول من جديد، ثم حاول مرة أخرى.</value>
   </data>
+  <data name="Your session ended" xml:space="preserve">
+    <value>انتهت جلستك</value>
+  </data>
+  <data name="Sign in" xml:space="preserve">
+    <value>تسجيل الدخول</value>
+  </data>
+  <data name="Sign in to continue. Everything on this page stays as it is." xml:space="preserve">
+    <value>سجّل الدخول للمتابعة. يبقى كل ما في هذه الصفحة كما هو.</value>
+  </data>
+  <data name="Your browser blocked the sign-in window. Allow pop-ups for this site, then try again." xml:space="preserve">
+    <value>حظر متصفحك نافذة تسجيل الدخول. اسمح بالنوافذ المنبثقة لهذا الموقع، ثم حاول مرة أخرى.</value>
+  </data>
+  <data name="This sign-in window is no longer needed. You can close it." xml:space="preserve">
+    <value>لم تعد نافذة تسجيل الدخول هذه مطلوبة. يمكنك إغلاقها.</value>
+  </data>
 </root>

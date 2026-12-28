@@ -2032,4 +2032,19 @@
   <data name="The devices could not be signed out. Sign in again, then try again." xml:space="preserve">
     <value>Не удалось выполнить выход на устройствах. Войдите снова и повторите попытку.</value>
   </data>
+  <data name="Your session ended" xml:space="preserve">
+    <value>Ваш сеанс завершён</value>
+  </data>
+  <data name="Sign in" xml:space="preserve">
+    <value>Войти</value>
+  </data>
+  <data name="Sign in to continue. Everything on this page stays as it is." xml:space="preserve">
+    <value>Войдите, чтобы продолжить. Всё на этой странице останется как есть.</value>
+  </data>
+  <data name="Your browser blocked the sign-in window. Allow pop-ups for this site, then try again." xml:space="preserve">
+    <value>Браузер заблокировал окно входа. Разрешите всплывающие окна для этого сайта и повторите попытку.</value>
+  </data>
+  <data name="This sign-in window is no longer needed. You can close it." xml:space="preserve">
+    <value>Это окно входа больше не нужно. Его можно закрыть.</value>
+  </data>
 </root>
