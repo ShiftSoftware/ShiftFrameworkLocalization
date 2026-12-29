@@ -716,7 +716,7 @@
     <value>Перед входом подтвердите сохранённый адрес электронной почты.</value>
   </data>
   <data name="Send email verification link" xml:space="preserve">
-    <value>Отправить ссылку для подтверждения почты</value>
+    <value>Отправить ссылку для подтверждения</value>
   </data>
   <data name="Additional account verification is required before signing in." xml:space="preserve">
     <value>Перед входом требуется дополнительная проверка аккаунта.</value>
@@ -815,7 +815,7 @@
     <value>Подтверждение электронной почты здесь недоступно.</value>
   </data>
   <data name="Ask your administrator for a recovery code, then enter it with your current password to set up a new authenticator app for two-factor authentication (MFA). This does not reset your password." xml:space="preserve">
-    <value>Попросите у администратора код восстановления, затем введите его вместе с текущим паролем, чтобы настроить новое приложение-аутентификатор для двухфакторной аутентификации (MFA). Пароль при этом не сбрасывается.</value>
+    <value>Введите код восстановления от администратора и текущий пароль, чтобы настроить новое приложение-аутентификатор (MFA). Пароль не сбрасывается.</value>
   </data>
   <data name="Recovery code" xml:space="preserve">
     <value>Код восстановления</value>
@@ -824,7 +824,7 @@
     <value>Продолжить восстановление</value>
   </data>
   <data name="Recovery could not be verified. Check your password and recovery code, or ask the administrator for a new code." xml:space="preserve">
-    <value>Не удалось подтвердить восстановление. Проверьте пароль и код восстановления или попросите у администратора новый код.</value>
+    <value>Восстановление не подтверждено. Проверьте пароль и код или попросите у администратора новый код.</value>
   </data>
   <data name="Password changed" xml:space="preserve">
     <value>Пароль изменён</value>
@@ -905,7 +905,7 @@
     <value>Отсканируйте QR-код</value>
   </data>
   <data name="Scan this code with your authenticator app, or enter the setup key by hand. Then enter the 6-digit code the app shows." xml:space="preserve">
-    <value>Отсканируйте этот код приложением-аутентификатором или введите ключ настройки вручную. Затем введите 6-значный код, который покажет приложение.</value>
+    <value>Отсканируйте код приложением-аутентификатором или введите ключ вручную. Затем введите 6-значный код из приложения.</value>
   </data>
   <data name="Authenticator setup QR code" xml:space="preserve">
     <value>QR-код для настройки аутентификатора</value>
@@ -932,7 +932,7 @@
     <value>Отменить настройку</value>
   </data>
   <data name="You must set up two-factor authentication to continue" xml:space="preserve">
-    <value>Для продолжения необходимо настроить двухфакторную аутентификацию</value>
+    <value>Для входа настройте двухфакторную аутентификацию</value>
   </data>
   <data name="Could not start two-factor setup. Please try again." xml:space="preserve">
     <value>Не удалось начать настройку двухфакторной аутентификации. Попробуйте ещё раз.</value>
