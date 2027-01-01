@@ -841,4 +841,10 @@
   <data name="DensityTouchNote" xml:space="preserve">
     <value>الشاشات اللمسية تستخدم دائماً الوضع المريح.</value>
   </data>
+  <data name="SignedInPressAgain" xml:space="preserve">
+    <value>تم تسجيل دخولك. اضغط على "{0}" مرة أخرى.</value>
+  </data>
+  <data name="SignedInSaveAgain" xml:space="preserve">
+    <value>تم تسجيل دخولك. احفظ مرة أخرى.</value>
+  </data>
 </root>

@@ -26,6 +26,10 @@
     <Compile Update="Identity\Resource.Designer.cs">
       <DependentUpon>Resource.resx</DependentUpon>
     </Compile>
+    <!-- Written by hand too: the texts of ShiftIdentity's ready-made sign-in endpoints. -->
+    <Compile Update="Auth\Resource.Designer.cs">
+      <DependentUpon>Resource.resx</DependentUpon>
+    </Compile>
   </ItemGroup>
 	
     <ItemGroup>

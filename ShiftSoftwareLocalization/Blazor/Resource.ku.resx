@@ -277,4 +277,10 @@
   <data name="DensityTouchNote" xml:space="preserve">
     <value>شاشە دەستلێدراوەکان هەمیشە ئاسوودە بەکاردەهێنن.</value>
   </data>
+  <data name="SignedInPressAgain" xml:space="preserve">
+    <value>چوویتە ژوورەوە. دووبارە پەنجە بنێ بە "{0}".</value>
+  </data>
+  <data name="SignedInSaveAgain" xml:space="preserve">
+    <value>چوویتە ژوورەوە. دووبارە پاشەکەوتی بکە.</value>
+  </data>
 </root>

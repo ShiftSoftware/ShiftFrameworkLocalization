@@ -892,4 +892,10 @@
   <data name="DensityTouchNote" xml:space="preserve">
     <value>На сенсорных экранах всегда используется свободная плотность.</value>
   </data>
+  <data name="SignedInPressAgain" xml:space="preserve">
+    <value>Вы вошли. Нажмите «{0}» ещё раз.</value>
+  </data>
+  <data name="SignedInSaveAgain" xml:space="preserve">
+    <value>Вы вошли. Сохраните ещё раз.</value>
+  </data>
 </root>
